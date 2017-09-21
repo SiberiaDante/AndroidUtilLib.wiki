@@ -5,7 +5,7 @@ This is a Android development util lib.
 
 
 ## [About-View]
-    * SDTitleLayout          通用的标题栏的封装
+    * [SDTitleLayout]          通用的标题栏的封装
 
 
 ## [About-widget]
@@ -20,7 +20,25 @@ This is a Android development util lib.
 
 
 [About-Util]:https://github.com/SiberiaDante/SiberiaDanteLib/wiki/About-Util
+
+
+
+
+
+
+
 [About-View]:https://github.com/SiberiaDante/SiberiaDanteLib/wiki/About-View
+[SDTitleLayout]:https://github.com/SiberiaDante/SiberiaDanteLib/blob/8c050e081e3ca850d094e1feea9faeac05b1b24f/doc/view/SDTitleLayout.md
+
+
+
+
+
+
+
+
+
+
 [About-widget]:https://github.com/SiberiaDante/SiberiaDanteLib/wiki/About-widget
 
 
