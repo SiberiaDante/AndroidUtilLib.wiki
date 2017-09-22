@@ -2,12 +2,13 @@
 <h2><a href="#sdtitlelayout">SDTitleLayout</a></h2>
 <h2><a href="#sdtitlebar">SDTitleBar</a></h2>
 
-<h3 id="sdtitlelayout">一、SDTitleLayout详细说明</a></h3>
+<h3 name="sdtitlelayout">一、SDTitleLayout详细说明</a></h3>
 
 多功能、通用的、可在布局或者使用Java代码实现标题栏；支持沉浸式状态栏，支持左侧返回按钮（不需要手动实现页面返回），左侧支持图片+文字、图片、文字；右侧支持图片、文字等。
-## 图片有点虚，请见谅
+> 图片有点虚，请见谅
+
 ![图片](https://github.com/SiberiaDante/SiberiaDanteLib/blob/fef26b8dbc654f67c998c80fda5e9a7e9f114457/doc/assets/sd_title_layout.jpeg)
-## 在布局中使用：
+#### 在布局中使用：
 ```
 <com.siberiadante.lib.view.titlebar.SDTitleLayout
         android:id="@+id/title_layout_one"
@@ -32,7 +33,7 @@
         sd:d_title_size="18sp"
         sd:d_title_text="这里是标题" />
 ```
-## 使用Java代码：
+#### 使用Java代码：
 ```
   TitleBarLayout titleBarLayout = (TitleBarLayout) findViewById(R.id.title_layout);
         titleBarLayout.setTitleClickListener(new View.OnClickListener() {
@@ -52,7 +53,7 @@
             }
         });
 ```
-## 重点说明：
+#### 重点说明：
 * 若左侧文字或者按钮为返回键，只需要布局中使用如下代码即可：
     ```
     sd:d_is_back_view="true"
@@ -74,8 +75,8 @@
      ScreenUtil.setStatusTranslucent(this);
     ```
 
-## 其他属性说明
-#### xml中的属性：
+#### 其他属性说明
+##### xml中的属性：
 <table>
         <tr>
             <td>xml属性</td>
@@ -203,7 +204,7 @@
         </tr>
 </table>
 
-#### Java 代码中
+##### Java 代码中
 
 <table>
         <tr>
@@ -292,7 +293,7 @@
         </tr>
 </table>
 
-<h3 id="sdtitlebar">二、SDTitleBar详细说明</h3>
+<h3 name="sdtitlebar">二、SDTitleBar详细说明</h3>
 
 * 在xml中
 ```
