@@ -307,13 +307,13 @@
     <a name="sdtitlebar" id="sdtitlebar">二、SDTitleBar详细说明</a>
 </h3>
 
-#### 在xml中
+* 在xml中
 ```
     com.siberiadante.lib.view.titlebar.SDTitleBar
         android:layout_width="match_parent"
         android:layout_height="wrap_content" />
 ```
-#### 项目使用沉浸式状态栏的话，设置titleBar沉浸式：
+* 项目使用沉浸式状态栏的话，设置titleBar沉浸式：
 ```
  titleBar.setImmersive(true);
  ```
