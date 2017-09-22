@@ -308,11 +308,11 @@
 </h3>
 
 #### 在xml中
-```
+<pre><code>
     com.siberiadante.lib.view.titlebar.SDTitleBar
         android:layout_width="match_parent"
         android:layout_height="wrap_content" />
-```
+</pre></code>
 #### 项目使用沉浸式状态栏的话，设置titleBar沉浸式：
 ```
  titleBar.setImmersive(true);
