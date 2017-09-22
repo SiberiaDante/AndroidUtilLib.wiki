@@ -313,7 +313,7 @@
         android:layout_width="match_parent"
         android:layout_height="wrap_content" />
 ```
-* 项目使用沉浸式状态栏的话，设置titleBar沉浸式：
+#### 项目使用沉浸式状态栏的话，设置titleBar沉浸式：
 ```
  titleBar.setImmersive(true);
  ```
