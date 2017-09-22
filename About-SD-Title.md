@@ -1,14 +1,22 @@
 <h1>目录</h1>
-<h2><a href="#sdtitlelayout">SDTitleLayout</a></h2>
+<h2>
+    <a href="#sdtitlelayout">SDTitleLayout</a>
+</h2>
 
-<h2><a href="#sdtitlebar">SDTitleBar</a></h2>
+<h2>
+    <a href="#sdtitlebar">SDTitleBar</a>
+</h2>
 
-<a name="sdtitlelayout" id="sdtitlelayout><h3>一、SDTitleLayout详细说明</h3></a>
 
-多功能、通用的、可在布局或者使用Java代码实现标题栏；支持沉浸式状态栏，支持左侧返回按钮（不需要手动实现页面返回），左侧支持图片+文字、图片、文字；右侧支持图片、文字等。
-> 图片有点虚，请见谅
+<h3>
+    <a name="sdtitlelayout" id="sdtitlelayout>一、SDTitleLayout详细说明</a>
+</h3>
+
+<p>多功能、通用的、可在布局或者使用Java代码实现标题栏；支持沉浸式状态栏，支持左侧返回按钮（不需要手动实现页面返回），左侧支持图片+文字、图片、文字；右侧支持图片、文字等。</p>
+<p> 图片有点虚，请见谅</p>
 
 ![图片](https://github.com/SiberiaDante/SiberiaDanteLib/blob/fef26b8dbc654f67c998c80fda5e9a7e9f114457/doc/assets/sd_title_layout.jpeg)
+
 #### 在布局中使用：
 ```
 <com.siberiadante.lib.view.titlebar.SDTitleLayout
@@ -294,7 +302,10 @@
         </tr>
 </table>
 
-<a name="sdtitlebar" id="sdtitlebar><h3>二、SDTitleBar>详细说明</h3></a>
+
+<h3>
+    <a name="sdtitlebar" id="sdtitlebar>二、SDTitleBar详细说明</a>
+</h3>
 
 * 在xml中
 ```
