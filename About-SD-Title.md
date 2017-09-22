@@ -307,7 +307,7 @@
     <a name="sdtitlebar" id="sdtitlebar>二、SDTitleBar详细说明</a>
 </h3>
 
-* 在xml中
+#### 在xml中
 ```
     com.siberiadante.lib.view.titlebar.SDTitleBar
         android:layout_width="match_parent"
