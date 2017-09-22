@@ -43,7 +43,6 @@ final SDCustomDialog customDialog = new SDCustomDialog(this, R.layout.dialog_lay
         customDialog.show();
 ```
 * 想要支持更多自定义设置，使用如下构造，了解更多请阅读源码
-
 ```
    /**
      * 属性说明
