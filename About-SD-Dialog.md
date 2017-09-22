@@ -1,6 +1,6 @@
 <h1>目录</h1>
-&nbsp;&nbsp;&nbsp;&nbsp;<h4><a href="sdcustomdialog">SDCustomDialog</a></h4>
-&nbsp;&nbsp;&nbsp;&nbsp;<h4><a href="">SDNiceDialog</a></h4>
+&nbsp;&nbsp;&nbsp;&nbsp;<h4><a href="#sdcustomdialog">SDCustomDialog</a></h4>
+&nbsp;&nbsp;&nbsp;&nbsp;<h4><a href="#sdnicedialog">SDNiceDialog</a></h4>
 &nbsp;&nbsp;&nbsp;&nbsp;<h4><a href="">SDBottomDialog</a></h4>
 &nbsp;&nbsp;&nbsp;&nbsp;<h4><a href="">SDEditDialog</a></h4>
 &nbsp;&nbsp;&nbsp;&nbsp;<h4><a href="">SDEnsureDialog</a></h4>
@@ -63,8 +63,41 @@ final SDCustomDialog customDialog = new SDCustomDialog(this, R.layout.dialog_lay
 ```
 
 <h3>
-    <a name="" id="">二、SDNiceDialog</a>
+    <a name="sdnicedialog" id="sdnicedialog">二、SDNiceDialog</a>
 </h3>
+*基本使用：传入dialog布局即可，可通过holder.getView()获取子控件做相应的处理
+
+```
+SDNiceDialog.init()
+                .setLayoutId(R.layout.friend_set_layout)
+                .setConvertListener(new ViewConvertListener() {
+                    @Override
+                    public void convertView(ViewHolder holder, final BaseNiceDialog dialog) {
+                        holder.getView(R.id.tv_friend_label).setOnClickListener(new View.OnClickListener() {
+                            @Override
+                            public void onClick(View view) {
+                                SDToast.toast("设置备注和标签按钮被点击");
+                                dialog.dismiss();
+                            }
+                        });
+
+                    }
+                })
+                .setShowBottom(true)
+                .setHeight(310)
+                .show(getSupportFragmentManager());
+```
+* 其他属性说明
+```
+          .setDimAmount(0.3f)     //调节灰色背景透明度[0-1]，默认0.5f
+          .setShowBottom(true)     //是否在底部显示dialog，默认flase
+          .setMargin()     //dialog左右两边到屏幕边缘的距离（单位：dp），默认0dp
+          .setWidth()     //dialog宽度（单位：dp），默认为屏幕宽度，-1代表WRAP_CONTENT
+          .setHeight()     //dialog高度（单位：dp），默认为WRAP_CONTENT
+          .setOutCancel(false)     //点击dialog外是否可取消，默认true
+          .setAnimStyle(R.style.EnterExitAnimation)     //设置dialog进入、退出的动画style(底部显示的dialog有默认动画)
+          .show(getSupportFragmentManager());     //显示dialog
+```
 <h3>
     <a name="" id="">三、SDBottomDialog</a>
 </h3>
