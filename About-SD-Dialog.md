@@ -6,7 +6,7 @@
     <a href="#sdnicedialog">SDNiceDialog</a>
 </h4>
 <h4>
-    <a href="">SDBottomDialog</a>
+    <a href="#sdbottomdialog">SDBottomDialog</a>
 </h4>
 <h4>
     <a href="">SDEditDialog</a>
