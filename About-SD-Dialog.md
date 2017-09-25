@@ -1,6 +1,6 @@
 <h1>目录</h1>
 <h4>
-    <a href="#sdcustomdialog">SDCustomDialog</a>
+    [SDCustomDialog](#sdcustomdialog)
 </h4>
 <h4>
     <a href="#sdnicedialog">SDNiceDialog</a>
