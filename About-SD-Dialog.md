@@ -7,9 +7,10 @@
 * [SDEnsureDialog](#sdensuredialog)
 * [SDEnsureSubDialog](#sdensuresubdialog)
 
-<h3><a name="sdcustomdialog" id="sdcustomdialog">一、SDCustomDialog</a></h3>
+<h3 name="sdcustomdialog" id="sdcustomdialog">一、SDCustomDialog</h3>
 
-    * 使用中，只需要传入自定义的Dialog布局和需要给Dialog设置点击事件的控件即可，如：
+* 使用中，只需要传入自定义的Dialog布局和需要给Dialog设置点击事件的控件即可，如：
+
     ```
     final SDCustomDialog customDialog = new SDCustomDialog(this, R.layout.dialog_layout, new int[]{R.id.dialog_sure, R.id.dialog_cancel});
             customDialog.setOnCenterItemClickListener(new SDCustomDialog.OnCustomDialogItemClickListener() {
@@ -30,7 +31,7 @@
             customDialog.show();
     ```
 
-    * 想要支持更多自定义设置，使用如下构造，了解更多请阅读源码
+* 想要支持更多自定义设置，使用如下构造，了解更多请阅读源码
 
     ```
        /**
@@ -63,9 +64,10 @@
             customDialog.show();
     ```
 
-<h3><a name="sdnicedialog" id="sdnicedialog">二、SDNiceDialog</a></h3>
+<h3 name="sdnicedialog" id="sdnicedialog">二、SDNiceDialog</h3>
 
-    *基本使用：传入dialog布局即可，可通过holder.getView()获取子控件做相应的处理
+* 基本使用：传入dialog布局即可，可通过holder.getView()获取子控件做相应的处理
+
     ```
     SDNiceDialog.init()
                     .setLayoutId(R.layout.friend_set_layout)
@@ -86,7 +88,7 @@
                     .setHeight(310)
                     .show(getSupportFragmentManager());
     ```
-    * 其他属性说明
+* 其他属性说明
     <table>
         <tr>
             <td>.setDimAmount(0.3f)</tr>
@@ -121,15 +123,86 @@
             <td>显示dialog</tr>
         </td>
     </table>
-<h3><a name="sdbottomdialog" id="sdbottomdialog">三、SDBottomDialog</a></h3>
+<h3 name="sdbottomdialog" id="sdbottomdialog">三、SDBottomDialog</h3>
 
-<h3>
-    <a name="sdeditdialog" id="sdeditdialog">四、SDEditDialog</a>
-</h3>
-<h3>
-    <a name="sdensuredialog" id="sdensuredialog">五、SDEnsureDialog</a>
-</h3>
-<h3>
-    <a name="sdensuresubdialog" id="">六、SDEnsureSubDialog</a>
-</h3>
+* 一个仿IOS底部弹窗的dialog，可以添加多个条目，并且支持自定义字体颜色
+
+    ```
+        new SDBottomDialog(this).builder()
+                        .setTitle("选择").setCancelable(false).setCanceled(true)
+                        .addSheetItem("相机", SDBottomDialog.SheetItemColor.Blue, new SDBottomDialog.OnSheetItemClickListener() {
+                            @Override
+                            public void onClick(int which) {
+                            }
+                        })
+                        .addSheetItem("相册", SDBottomDialog.SheetItemColor.Blue, new SDBottomDialog.OnSheetItemClickListener() {
+                            @Override
+                            public void onClick(int which) {
+                            }
+                        })
+                        .addSheetItem(...)
+                        .show();
+    ```
+
+<h3 name="sdeditdialog" id="sdeditdialog">四、SDEditDialog</h3>
+
+* 可编辑的、带确认和取消按钮的Dialog
+    ```
+    final SDEditDialog dialog = new SDEditDialog(this).builder();
+            dialog.setTitle("可编辑Dialog");
+            dialog.setCancelable(false);
+            dialog.setNegativeButton("取消", new View.OnClickListener() {
+                @Override
+                public void onClick(View view) {
+                }
+            });
+            dialog.setPositiveButton("确定", new View.OnClickListener() {
+                @Override
+                public void onClick(View view) {
+                    final String msg = dialog.getMsg();
+                    SDToast.toast("输入内容为：" + msg);
+                    dialog.dismiss();
+                }
+            });
+            dialog.show();
+    ```
+<h3 name="sdensuredialog" id="sdensuredialog">五、SDEnsureDialog</h3>
+
+* 带标题、取消按钮、确认按钮的弹窗提示Dialog，标题、取消、确认对应的文字可以自定义
+    ```
+    ensureDialog = new SDEnsureDialog(this).builder()
+                    .setGravity(Gravity.CENTER)//默认居中，可以不设置
+                    .setTitle("这里是一个标题", ContextCompat.getColor(this,R.color.black))//可以不设置标题颜色，默认系统颜色
+                    .setCancelable(false)
+                    .setNegativeButton("取消", new View.OnClickListener() {//可以选择设置颜色和不设置颜色两个方法
+                        @Override
+                        public void onClick(View view) {
+
+                        }
+                    })
+                    .setPositiveButton("确认", getResources().getColor(R.color.red), new View.OnClickListener() {//可以选择设置颜色和不设置颜色两个方法
+                        @Override
+                        public void onClick(View view) {
+                            ensureDialog.dismiss();
+
+                        }
+                    });
+            ensureDialog.show();
+    ```
+<h3 name="sdensuresubdialog" id="">六、SDEnsureSubDialog</h3>
+
+* 确认Dialog，可设置logo、标题、内容
+    ```
+    final SDEnsureSubDialog sdEnsureSubDialog = new SDEnsureSubDialog(this);//提示弹窗
+            sdEnsureSubDialog.setLogo(R.drawable.notice);//设置logo
+            sdEnsureSubDialog.setTitle("SiberiaDante");//设置标题
+            sdEnsureSubDialog.setContent(getString(R.string.about_me));//设置内容
+            sdEnsureSubDialog.getTvSure().setOnClickListener(new View.OnClickListener() {
+                @Override
+                public void onClick(View v) {
+                    sdEnsureSubDialog.cancel();
+                }
+            });
+            sdEnsureSubDialog.show();
+    ```
 
