@@ -1,10 +1,10 @@
 # SiberiaDanteLib
->#### 旨在打造一款属于Android开发的强大工具库(部分代码资料来源网络，如有侵权，联系[本人](https://github.com/SiberiaDante/SiberiaDanteLib/blob/d30aec89d5a4972db5ee018a0f9127641b18f8a0/doc/ABOUTME.md)删除。持续更新维护中……）
+>#### 旨在打造一款属于Android开发的强大工具库(部分代码资料来源网络，如有侵权，联系[本人](https://github.com/SiberiaDante/SiberiaDanteLib/wiki/About-Me.md)删除。持续更新维护中……）
 >#### 项目包含library和sample，每个library中的工具类都在sample中作了测试，使用中也可以参考sample.
 >#### sample已内置Fragment懒加载、侧滑返回等许多主流技术
 >#### 所有util、view本人都经过亲测，可用，如遇到bug，烦请提交[Issuses](https://github.com/SiberiaDante/SiberiaDanteLib/issues)，万分感谢
 
-[体验sample-apk](https://github.com/SiberiaDante/SiberiaDanteLib/tree/d30aec89d5a4972db5ee018a0f9127641b18f8a0/sample/sample-debug.apk)
+[体验sample-apk](https://github.com/SiberiaDante/SiberiaDanteLib/tree/399733e8cfbd337d4e7562cc52cefec48890f545/doc/assets/sample/sample-debug.apk)
 ## 推荐
 >* [Android开发必备经典收藏集（整理中）]
 >* [TitleLayout——通用万能标题栏]
@@ -23,8 +23,8 @@ dependencies {
 
 > [版本更新说明](https://github.com/SiberiaDante/SiberiaDanteLib/blob/d30aec89d5a4972db5ee018a0f9127641b18f8a0/doc/VERSION_UPDATE.md)
 
-## view
-### <a href="https://github.com/SiberiaDante/SiberiaDanteLib/wiki/About-SD-Dialog">Dialog相关</a>
+## SD-view
+### <a href="https://github.com/SiberiaDante/SiberiaDanteLib/wiki/About-SD-Dialog">SD-Dialog</a>
 
 <table>
     <tr style="color:red">
@@ -57,7 +57,7 @@ dependencies {
     </tr>
 </table>
 
-### <a href="https://github.com/SiberiaDante/SiberiaDanteLib/wiki/About-SD-TitleBar">标题栏相关</a>
+### <a href="https://github.com/SiberiaDante/SiberiaDanteLib/wiki/About-SD-TitleBar">SD-TitleBar</a>
 <table border="1">
     <tr>
         <th colspan="2" style="color:red">标题栏</th>
@@ -72,7 +72,7 @@ dependencies {
     </tr>
 </table>
 
-### <a href="https://github.com/SiberiaDante/SiberiaDanteLib/wiki/About-SD-View">其他View相关</a>
+### <a href="https://github.com/SiberiaDante/SiberiaDanteLib/wiki/About-SD-View">其他SD-View相关</a>
 <table border="1">
     <tr>
         <th colspan="2" style="color:red">其他View相关</th>
@@ -91,20 +91,58 @@ dependencies {
     </tr>
 </table>
 
-## widget
-* [SDCenterAlignImageSpan]     图文混排对齐
-* [SDHexagonView]             正六边形TextView
-* [SDLetterSpaceTextView] 可设置文字间距的TextView
-* [SDRoundFrameLayout] 可在布局中直接设置shape相关的属性（背景颜色、角度等）
-* [SDRoundImage] 圆形ImageView控件,直接在布局中使用
-* [SDRoundLinearLayout] 可在布局中直接设置shape相关的属性（背景颜色、角度等）
-* [SDRoundRelativeLayout] 可在布局中直接设置shape相关的属性（背景颜色、角度等）
-* [SDRoundTextView] 可在布局中直接设置shape相关的属性（背景颜色、角度等）
-* [SDRadioButtom] 可设置图片大小的RadioButton
-* [SuperTextView]超酷炫的TextView，可以设置出各种特效文字(原文地址：http://www.jianshu.com/p/1b91e11e441d)
-* [TabRadioButton] 可设置图片尺寸的RadioButton，适用于图文结合的RadioButton
-* [JustifyTextView] 适用文字对齐，错乱修正等；原文地址：https://github.com/ufo22940268/android-justifiedtextview
-* [PhotoViewPager] 可左右滑动照片查看器
+## <a href="https://github.com/SiberiaDante/SiberiaDanteLib/wiki/About-SD-Widget">SD-Widget</a>
+
+<table>
+    <tr style="color:red">
+        <th>SD-Widget相关类</th>
+        <th>SD-Widget相关类简要说明</th>
+    </tr>
+    <tr>
+        <td>SDCenterAlignImageSpan</td>
+        <td>图文混排对齐</td>
+    </tr>
+    <tr>
+        <td>SDHexagonView</td>
+        <td>正六边形TextView</td>
+    </tr>
+    <tr>
+        <td>SDJustifyTextView</td>
+        <td>适用文字对齐，错乱修正等；原文地址：https://github.com/ufo22940268/android-justifiedtextview</td>
+    </tr>
+    <tr>
+        <td>SDLetterSpaceTextView</td>
+        <td>可设置文字间距的TextView</td>
+    </tr>
+    <tr>
+        <td>SDRadioButton</td>
+        <td>可设置图片大小的RadioButton</td>
+    </tr>
+    <tr>
+        <td>SDRoundFrameLayout</td>
+        <td>可在布局中直接设置shape相关的属性（背景颜色、角度等）</td>
+    </tr>
+    <tr>
+        <td>SDRoundImage</td>
+        <td>圆形ImageView控件,直接在布局中使用</td>
+    </tr>
+    <tr>
+        <td>SDRoundLinearLayout</td>
+        <td>可在布局中直接设置shape相关的属性（背景颜色、角度等）</td>
+    </tr>
+    <tr>
+        <td>SDRoundRelativeLayout</td>
+        <td>可在布局中直接设置shape相关的属性（背景颜色、角度等）</td>
+    </tr>
+    <tr>
+        <td>SDRoundTextView</td>
+        <td>可在布局中直接设置shape相关的属性（背景颜色、角度等）</td>
+    </tr>
+    <tr>
+        <td>SuperTextView</td>
+        <td>超酷炫的TextView，可以设置出各种特效文字</td>
+    </tr>
+</table>
 
 ## <a href="https://github.com/SiberiaDante/SiberiaDanteLib/wiki/About-SD-Util">SD-Util</a>
 
