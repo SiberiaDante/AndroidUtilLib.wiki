@@ -10,6 +10,9 @@
 
 
 </ul>
+* [SDCustomDialog](#sdcustomdialog)
+* [SDNiceDialog](#sdnicedialog)
+* [SDBottomDialog](#sdbottomdialog)
 
 <h4>
     [SDCustomDialog](#sdcustomdialog)
