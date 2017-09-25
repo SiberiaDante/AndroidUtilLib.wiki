@@ -1,23 +1,4 @@
 # SiberiaDanteLib
->#### 旨在打造一款属于Android开发的强大工具库(部分代码资料来源网络，如有侵权，联系[本人](https://github.com/SiberiaDante/SiberiaDanteLib/wiki/About-Me.md)删除。持续更新维护中……）
->#### 项目包含library和sample，每个library中的工具类都在sample中作了测试，如遇到bug，烦请提交[Issuses](https://github.com/SiberiaDante/SiberiaDanteLib/issues)，万分感谢.使用中也可以参考sample.
-
-[下载体验sample-apk](https://github.com/SiberiaDante/SiberiaDanteLib/tree/399733e8cfbd337d4e7562cc52cefec48890f545/doc/assets/sample/sample-debug.apk)
-## 推荐
->* [Android开发必备经典收藏集（整理中）]
->* [TitleLayout——通用万能标题栏]
->* [CustomDialog——通用万能Dialog]
-
-## gradle依赖方法
-```
-dependencies {
-    compile 'com.github.SibreiaDante:SiberiaDanteLib:v1.0.2'
-	}
-```
-## 使用说明
-
- * 使用之前需要在Application中初始化SiberiaDanteLib.initLib(context);
- * 开启Debug模式：SiberiaDanteLib.setDebug(true);
 
 > [版本更新说明](https://github.com/SiberiaDante/SiberiaDanteLib/blob/d30aec89d5a4972db5ee018a0f9127641b18f8a0/doc/VERSION_UPDATE.md)
 
