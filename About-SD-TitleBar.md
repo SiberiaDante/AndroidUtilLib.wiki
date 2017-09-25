@@ -7,10 +7,7 @@
     <a href="#sdtitlebar">SDTitleBar</a>
 </h2>
 
-
-<h3>
-    <a name="sdtitlelayout" id="sdtitlelayout">一、SDTitleLayout详细说明</a>
-</h3>
+<h3 name="sdtitlelayout" id="sdtitlelayout">一、SDTitleLayout详细说明</h3>
 
 <p>多功能、通用的、可在布局或者使用Java代码实现标题栏；支持沉浸式状态栏，支持左侧返回按钮（不需要手动实现页面返回），左侧支持图片+文字、图片、文字；右侧支持图片、文字等。</p>
 <p> 图片有点虚，请见谅</p>
@@ -303,9 +300,7 @@
 </table>
 
 
-<h3>
-    <a name="sdtitlebar" id="sdtitlebar">二、SDTitleBar详细说明</a>
-</h3>
+<h3 name="sdtitlebar" id="sdtitlebar">二、SDTitleBar详细说明</h3>
 
 * 在xml中
 ```
