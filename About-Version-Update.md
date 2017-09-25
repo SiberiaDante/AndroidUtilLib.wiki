@@ -1,4 +1,6 @@
 ## [版本更新说明]
+* 1.0.8
+    * 更新SDActivityUtil
 * 1.0.7
     * 增加SDBitmapUtil
     * 增加SDCustomDialog

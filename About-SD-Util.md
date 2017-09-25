@@ -22,12 +22,27 @@
             <td>通过浏览器打开一个链接</td>
         </tr>
         <tr>
-            <td>launchActivity(String packageName, String activityName)</td>
-            <td>启动一个不需要传值的Activity</td>
+            <td>startActivity(@NonNull final Class<?> cls)</td>
+            <td>启动一个Activity</td>
         </tr>
         <tr>
-            <td>launchActivity(String packageName, String activityName, Bundle bundle)</td>
-            <td>启动一个需要传值的Activity</td>
+            <td>startActivity(@NonNull final Class<?> cls,@NonNull final Bundle options)</td>
+            <td>启动一个Activity</td>
+        </tr>
+        <tr>
+            <td>startActivity(@NonNull final Activity activity,
+                              @NonNull final Bundle extras,
+                              @NonNull final String pkg,
+                              @NonNull final String cls)</td>
+            <td>启动一个Activity</td>
+        </tr>
+        <tr>
+            <td>startActivity(@NonNull final Activity activity,
+                              @NonNull final Bundle extras,
+                              @NonNull final Class<?> cls,
+                              @AnimRes final int enterAnim,
+                              @AnimRes final int exitAnim)</td>
+            <td>启动一个Activity</td>
         </tr>
         <tr>
             <td>isActivityExists(@Nullable String packageName, @Nullable String activityName)</td>
@@ -36,6 +51,9 @@
         <tr>
             <td>getLauncherActivity(String packageName)</td>
             <td>获取包名为packageName的APP的启动Activity</td>
+        </tr>
+        <tr>
+            <th colspan="2">startActivity()方法封装多种，包含设置Activity启动动画、关闭动画、页面传值等，具体请阅读源码</th>
         </tr>
     </table>
 
@@ -229,11 +247,151 @@
 <h2 name="sdbitmaputil" id="sdbitmaputil">SDBitmapUtil说明文档</h2>
     <table>
             <tr>
-                <th colspan="2">ClearUtil</th>
+                <th colspan="2">SDBitmapUtil</th>
+            </tr>
+             <tr>
+                 <td>bitmap2Bytes(Bitmap bitmap)</td>
+                 <td>bitmap转byteArr</td>
+             </tr>
+            <tr>
+                <td>bitmap2Bytes(Bitmap bitmap, int quality)</td>
+                <td>bitmap转byteArr</td>
             </tr>
             <tr>
-                <td>clearInternalCache()</td>
-                <td>清除应用内部缓存</td>
+                <td>bitmap2Bytes(Bitmap bitmap, Bitmap.CompressFormat format)</td>
+                <td>bitmap转byteArr</td>
+            </tr>
+            <tr>
+                <td><bitmap2Bytes(Bitmap bitmap, Bitmap.CompressFormat format, int quality)/td>
+                <td>bitmap转byteArr</td>
+            </tr>
+            <tr>
+                <td>bitmap2StrByBase64(Bitmap bitmap)</td>
+                <td>将Bitmap转换成Base64字符串</td>
+            </tr>
+            <tr>
+                <td>bitmap2StrByBase64(Bitmap bitmap, int quality)</td>
+                <td>将Bitmap转换成Base64字符串</td>
+            </tr>
+            <tr>
+                <td>bitmap2StrByBase64(Bitmap bitmap, Bitmap.CompressFormat format)</td>
+                <td>将Bitmap转换成Base64字符串</td>
+            </tr>
+            <tr>
+                <td>bitmap2StrByBase64(Bitmap bitmap, Bitmap.CompressFormat format, int quality)</td>
+                <td>将Bitmap转换成Base64字符串</td>
+            </tr>
+            <tr>
+                <td>drawable2Bytes(Drawable drawable)</td>
+                <td>drawable转byteArr</td>
+            </tr>
+            <tr>
+                <td>drawable2Bytes(Drawable drawable, int quality)</td>
+                <td>drawable转byteArr</td>
+            </tr>
+            <tr>
+                <td>drawable2Bytes(Drawable drawable, Bitmap.CompressFormat format)</td>
+                <td>drawable转byteArr</td>
+            </tr>
+            <tr>
+                <td>drawable2Bytes(Drawable drawable, Bitmap.CompressFormat format, int quality)</td>
+                <td>drawable转byteArr</td>
+            </tr>
+            <tr>
+                <td>drawable2Base64(Drawable drawable)</td>
+                <td>drawable转base64</td>
+            </tr>
+            <tr>
+                <td>drawable2Base64(Drawable drawable, int quality)</td>
+                <td>drawable转base64</td>
+            </tr>
+            <tr>
+                <td>drawable2Base64(Drawable drawable, Bitmap.CompressFormat format)</td>
+                <td>drawable转base64</td>
+            </tr>
+            <tr>
+                <td>drawable2Base64(Drawable drawable, Bitmap.CompressFormat format, int quality)</td>
+                <td>drawable转base64</td>
+            </tr>
+            <tr>
+                <td>bytes2Bitmap(byte[] bytes)</td>
+                <td>byteArr转bitmap</td>
+            </tr>
+            <tr>
+                <td>bytes2Bitmap(byte[] bytes, int offset)</td>
+                <td>byteArr转bitmap</td>
+            </tr>
+            <tr>
+                <td>bytes2Drawable(byte[] bytes) </td>
+                <td>byteArr转drawable</td>
+            </tr>
+            <tr>
+                <td>bytes2Drawable(byte[] bytes, int offset) </td>
+                <td>byteArr转drawable</td>
+            </tr>
+            <tr>
+                <td>bitmap2Drawable(final Bitmap bitmap)</td>
+                <td>bitmap转drawable</td>
+            </tr>
+            <tr>
+                <td>drawable2Bitmap(final Drawable drawable)</td>
+                <td>drawable转bitmap</td>
+            </tr>
+            <tr>
+                <td>view2Bitmap(final View view)</td>
+                <td>view转bitmap</td>
+            </tr>
+            <tr>
+                <td>view2Bitmap(final View view, Bitmap.Config config)</td>
+                <td>view转bitmap</td>
+            </tr>
+            <tr>
+                <td>toRound(final Bitmap src)</td>
+                <td>Bitmap转为圆形图片</td>
+            </tr>
+            <tr>
+                <td>toRound(final Bitmap src,@IntRange(from = 0) int borderSize,@ColorInt int borderColor)</td>
+                <td>Bitmap转为圆形图片</td>
+            </tr>
+            <tr>
+                <td>toRoundCorner(final Bitmap src,final float radius)</td>
+                <td>Bitmap转为圆角图片</td>
+            </tr>
+            <tr>
+                <td>toRoundCorner(final Bitmap src,final float radius,@IntRange(from = 0) int borderSize,@ColorInt int borderColor) </td>
+                <td>Bitmap转为圆角图片</td>
+            </tr>
+            <tr>
+                <td></td>
+                <td></td>
+            </tr>
+            <tr>
+                <td></td>
+                <td></td>
+            </tr>
+            <tr>
+                <td></td>
+                <td></td>
+            </tr>
+            <tr>
+                <td></td>
+                <td></td>
+            </tr>
+            <tr>
+                <td></td>
+                <td></td>
+            </tr>
+            <tr>
+                <td></td>
+                <td></td>
+            </tr>
+            <tr>
+                <td></td>
+                <td></td>
+            </tr>
+            <tr>
+                <td></td>
+                <td></td>
             </tr>
     </table>
 
