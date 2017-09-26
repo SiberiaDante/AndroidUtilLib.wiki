@@ -482,7 +482,7 @@
                                       final Bitmap watermark,
                                       final int x, final int y,
                                       final int alpha) </td>
-                <td></td>
+                <td>添加图片水印</td>
             </tr>
             <tr>
                 <td>addImageWatermark(final Bitmap src,
@@ -508,6 +508,169 @@
             <tr>
                 <td>toGray(final Bitmap src, final boolean recycle)</td>
                 <td>转为灰度图片</td>
+            </tr>
+            <tr>
+                <td>fastBlur(final Bitmap src,
+                             @FloatRange(from = 0, to = 1, fromInclusive = false) final float scale,
+                             @FloatRange(from = 0, to = 25, fromInclusive = false) final float radius)</td>
+                <td>快速模糊图片<p>先缩小原图，对小图进行模糊，再放大回原先尺寸</p></td>
+            </tr>
+            <tr>
+                <td>fastBlur(final Bitmap src,
+                             @FloatRange(from = 0, to = 1, fromInclusive = false) final float scale,
+                             @FloatRange(from = 0, to = 25, fromInclusive = false) final float radius,
+                             final boolean recycle)</td>
+                <td>快速模糊图片<p>先缩小原图，对小图进行模糊，再放大回原先尺寸</p></td>
+            </tr>
+            <tr>
+                <td>renderScriptBlur(final Bitmap src,@FloatRange(from = 0, to = 25, fromInclusive = false) final float radius) </td>
+                <td>renderScript模糊图片<p>API大于17</p></td>
+            </tr>
+            <tr>
+                <td>renderScriptBlur(final Bitmap src,
+                                     @FloatRange(from = 0, to = 25, fromInclusive = false) final float radius,
+                                     final boolean recycle) </td>
+                <td>renderScript模糊图片<p>API大于17</p></td>
+            </tr>
+            <tr>
+                <td>stackBlur(final Bitmap src, final int radius)</td>
+                <td>stack模糊图片</td>
+            </tr>
+            <tr>
+                <td>stackBlur(final Bitmap src, final int radius, final boolean recycle)</td>
+                <td>stack模糊图片</td>
+            </tr>
+            <tr>
+                <td>binaryzation(Bitmap bitmap)</td>
+                <td>图片二值化</td>
+            </tr>
+            <tr>
+                <td>save(final Bitmap src, final String filePath)</td>
+                <td>保存图片</td>
+            </tr>
+            <tr>
+                <td> save(final Bitmap src, final String filePath, final Bitmap.CompressFormat format)</td>
+                <td>保存图片</td>
+            </tr>
+            <tr>
+                <td>save(final Bitmap src, final File file, final Bitmap.CompressFormat format)</td>
+                <td>保存图片</td>
+            </tr>
+            <tr>
+                <td>save(final Bitmap src, final String filePath, final Bitmap.CompressFormat format, final boolean recycle)</td>
+                <td>保存图片</td>
+            </tr>
+            <tr>
+                <td>isImage(final File file)</td>
+                <td>根据文件名判断文件是否为图片</td>
+            </tr>
+            <tr>
+                <td>isImage(final String filePath) </td>
+                <td>根据文件名判断文件是否为图片</td>
+            </tr>
+            <tr>
+                <td>getImageType(final String filePath)</td>
+                <td>获取图片类型</td>
+            </tr>
+            <tr>
+                <td>getImageType(final File file)</td>
+                <td>获取图片类型</td>
+            </tr>
+            <tr>
+                <td>getImageType(final InputStream is)</td>
+                <td>获取图片类型</td>
+            </tr>
+            <tr>
+                <td>getImageType(final byte[] bytes)</td>
+                <td>获取图片类型</td>
+            </tr>
+            <tr>
+                <td>isJPEG(final byte[] b)</td>
+                <td>判断图片类型是否为JPEG</td>
+            </tr>
+            <tr>
+                <td>isGIF(final byte[] b)</td>
+                <td>判断图片类型是否为GIF</td>
+            </tr>
+            <tr>
+                <td>isPNG(final byte[] b)</td>
+                <td><判断图片类型是否为PNG/td>
+            </tr>
+            <tr>
+                <td>isBMP(final byte[] b)</td>
+                <td>判断图片类型是否为BMP</td>
+            </tr>
+            <tr>
+                <td>isEmptyBitmap(final Bitmap src)</td>
+                <td>判断bitmap对象是否为空</td>
+            </tr>
+            <tr>
+                <td>compressByScale(final Bitmap src, final int newWidth, final int newHeight)</td>
+                <td>按缩放压缩图片</td>
+            </tr>
+            <tr>
+                <td>compressByScale(final Bitmap src, final int newWidth, final int newHeight, final boolean recycle)</td>
+                <td>按缩放压缩图片</td>
+            </tr>
+            <tr>
+                <td>compressByScale(final Bitmap src, final float scaleWidth, final float scaleHeight)</td>
+                <td>按缩放压缩图片</td>
+            </tr>
+            <tr>
+                <td>compressByScale(final Bitmap src, final float scaleWidth, final float scaleHeight, final boolean recycle)</td>
+                <td>按缩放压缩图片</td>
+            </tr>
+            <tr>
+                <td>compressByQuality(final Bitmap src, final long maxByteSize)</td>
+                <td>按质量压缩图片</td>
+            </tr>
+            <tr>
+                <td>compressByQuality(final Bitmap src, final long maxByteSize, final boolean recycle)</td>
+                <td>按质量压缩图片</td>
+            </tr>
+            <tr>
+                <td>compressByQuality(final Bitmap src, @IntRange(from = 0, to = 100) final int quality)</td>
+                <td>按质量压缩图片</td>
+            </tr>
+            <tr>
+                <td>compressByQuality(final Bitmap src, @IntRange(from = 0, to = 100) final int quality, final boolean recycle)</td>
+                <td>按质量压缩图片</td>
+            </tr>
+            <tr>
+                <td>compressBySampleSize(final Bitmap src, final int sampleSize)</td>
+                <td>按采样大小压缩图片</td>
+            </tr>
+            <tr>
+                <td>compressBySampleSize(final Bitmap src, final int sampleSize, final boolean recycle)</td>
+                <td>按采样大小压缩图片</td>
+            </tr>
+            <tr>
+                <td>calculateInSampleSize(final BitmapFactory.Options options, final int maxWidth, final int maxHeight)</td>
+                <td></td>
+            </tr>
+            <tr>
+                <td></td>
+                <td></td>
+            </tr>
+            <tr>
+                <td></td>
+                <td></td>
+            </tr>
+            <tr>
+                <td></td>
+                <td></td>
+            </tr>
+            <tr>
+                <td></td>
+                <td></td>
+            </tr>
+            <tr>
+                <td></td>
+                <td></td>
+            </tr>
+            <tr>
+                <td></td>
+                <td></td>
             </tr>
             <tr>
                 <td></td>
