@@ -3,7 +3,8 @@
   <component name="ChangeListManager">
     <list default="true" id="965ffb17-03dc-4634-9124-ab01dde9465a" name="Default" comment="">
       <change type="MODIFICATION" beforePath="$PROJECT_DIR$/.idea/workspace.xml" afterPath="$PROJECT_DIR$/.idea/workspace.xml" />
-      <change type="MODIFICATION" beforePath="$PROJECT_DIR$/_Sidebar.md" afterPath="$PROJECT_DIR$/_Sidebar.md" />
+      <change type="MODIFICATION" beforePath="$PROJECT_DIR$/About-SD-Util.md" afterPath="$PROJECT_DIR$/About-SD-Util.md" />
+      <change type="MODIFICATION" beforePath="$PROJECT_DIR$/About-Version-Update.md" afterPath="$PROJECT_DIR$/About-Version-Update.md" />
     </list>
     <ignored path="SiberiaDanteLib.wiki.iws" />
     <ignored path=".idea/workspace.xml" />
@@ -23,12 +24,12 @@
   </component>
   <component name="FileEditorManager">
     <leaf>
-      <file leaf-file-name="About-SD-Util.md" pinned="false" current-in-tab="false">
+      <file leaf-file-name="About-SD-Util.md" pinned="false" current-in-tab="true">
         <entry file="file://$PROJECT_DIR$/About-SD-Util.md">
           <provider selected="true" editor-type-id="split-provider[text-editor;MarkdownPreviewEditor]">
             <state split_layout="SPLIT">
-              <first_editor relative-caret-position="396">
-                <caret line="18" column="33" selection-start-line="18" selection-start-column="33" selection-end-line="18" selection-end-column="33" />
+              <first_editor relative-caret-position="-538">
+                <caret line="722" column="13" selection-start-line="722" selection-start-column="13" selection-end-line="722" selection-end-column="13" />
                 <folding />
               </first_editor>
               <second_editor>
@@ -38,12 +39,12 @@
           </provider>
         </entry>
       </file>
-      <file leaf-file-name="_Sidebar.md" pinned="false" current-in-tab="true">
-        <entry file="file://$PROJECT_DIR$/_Sidebar.md">
+      <file leaf-file-name="About-Version-Update.md" pinned="false" current-in-tab="false">
+        <entry file="file://$PROJECT_DIR$/About-Version-Update.md">
           <provider selected="true" editor-type-id="split-provider[text-editor;MarkdownPreviewEditor]">
             <state split_layout="SPLIT">
-              <first_editor relative-caret-position="176">
-                <caret line="8" column="104" selection-start-line="8" selection-start-column="104" selection-end-line="8" selection-end-column="104" />
+              <first_editor relative-caret-position="198">
+                <caret line="9" column="17" selection-start-line="9" selection-start-column="17" selection-end-line="9" selection-end-column="17" />
                 <folding />
               </first_editor>
               <second_editor>
@@ -81,9 +82,9 @@
         <option value="$PROJECT_DIR$/About-SD-Title.md" />
         <option value="$PROJECT_DIR$/About-Me.md" />
         <option value="$PROJECT_DIR$/Home.md" />
+        <option value="$PROJECT_DIR$/_Sidebar.md" />
         <option value="$PROJECT_DIR$/About-Version-Update.md" />
         <option value="$PROJECT_DIR$/About-SD-Util.md" />
-        <option value="$PROJECT_DIR$/_Sidebar.md" />
       </list>
     </option>
   </component>
@@ -447,13 +448,6 @@
       <option name="presentableId" value="Default" />
       <updated>1505978003244</updated>
     </task>
-    <task id="LOCAL-00006" summary="titlelayout">
-      <created>1505980421573</created>
-      <option name="number" value="00006" />
-      <option name="presentableId" value="LOCAL-00006" />
-      <option name="project" value="LOCAL" />
-      <updated>1505980421573</updated>
-    </task>
     <task id="LOCAL-00007" summary="titlelayout">
       <created>1505981345577</created>
       <option name="number" value="00007" />
@@ -790,7 +784,14 @@
       <option name="project" value="LOCAL" />
       <updated>1506403740924</updated>
     </task>
-    <option name="localTasksCounter" value="55" />
+    <task id="LOCAL-00055" summary="v1.0.7doc">
+      <created>1506403928234</created>
+      <option name="number" value="00055" />
+      <option name="presentableId" value="LOCAL-00055" />
+      <option name="project" value="LOCAL" />
+      <updated>1506403928234</updated>
+    </task>
+    <option name="localTasksCounter" value="56" />
     <servers />
   </component>
   <component name="ToolWindowManager">
@@ -1099,11 +1100,24 @@
         </state>
       </provider>
     </entry>
+    <entry file="file://$PROJECT_DIR$/_Sidebar.md">
+      <provider selected="true" editor-type-id="split-provider[text-editor;MarkdownPreviewEditor]">
+        <state split_layout="SPLIT">
+          <first_editor relative-caret-position="484">
+            <caret line="22" column="0" selection-start-line="22" selection-start-column="0" selection-end-line="22" selection-end-column="0" />
+            <folding />
+          </first_editor>
+          <second_editor>
+            <js_state />
+          </second_editor>
+        </state>
+      </provider>
+    </entry>
     <entry file="file://$PROJECT_DIR$/About-Version-Update.md">
       <provider selected="true" editor-type-id="split-provider[text-editor;MarkdownPreviewEditor]">
         <state split_layout="SPLIT">
-          <first_editor relative-caret-position="44">
-            <caret line="2" column="22" selection-start-line="2" selection-start-column="22" selection-end-line="2" selection-end-column="22" />
+          <first_editor relative-caret-position="198">
+            <caret line="9" column="17" selection-start-line="9" selection-start-column="17" selection-end-line="9" selection-end-column="17" />
             <folding />
           </first_editor>
           <second_editor>
@@ -1115,21 +1129,8 @@
     <entry file="file://$PROJECT_DIR$/About-SD-Util.md">
       <provider selected="true" editor-type-id="split-provider[text-editor;MarkdownPreviewEditor]">
         <state split_layout="SPLIT">
-          <first_editor relative-caret-position="396">
-            <caret line="18" column="33" selection-start-line="18" selection-start-column="33" selection-end-line="18" selection-end-column="33" />
-            <folding />
-          </first_editor>
-          <second_editor>
-            <js_state />
-          </second_editor>
-        </state>
-      </provider>
-    </entry>
-    <entry file="file://$PROJECT_DIR$/_Sidebar.md">
-      <provider selected="true" editor-type-id="split-provider[text-editor;MarkdownPreviewEditor]">
-        <state split_layout="SPLIT">
-          <first_editor relative-caret-position="176">
-            <caret line="8" column="104" selection-start-line="8" selection-start-column="104" selection-end-line="8" selection-end-column="104" />
+          <first_editor relative-caret-position="-538">
+            <caret line="722" column="13" selection-start-line="722" selection-start-column="13" selection-end-line="722" selection-end-column="13" />
             <folding />
           </first_editor>
           <second_editor>
