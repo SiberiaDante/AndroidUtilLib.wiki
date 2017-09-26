@@ -13,6 +13,7 @@
 * [SDFileUtil](#sdfileutil)
 
 <h2 <a href="#sdactivityutil">SDActivityUtil</a></h2>
+<h2 <a href="#sdfileutil">SDFileUtil</a></h2>
 
 <h2 name="sdactivityutil" id="sdactivityutil">SDActivityUtil:页面工具类</h2>
     <table>
