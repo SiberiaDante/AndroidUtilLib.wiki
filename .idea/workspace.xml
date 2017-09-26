@@ -27,8 +27,8 @@
         <entry file="file://$PROJECT_DIR$/About-SD-Util.md">
           <provider selected="true" editor-type-id="split-provider[text-editor;MarkdownPreviewEditor]">
             <state split_layout="SPLIT">
-              <first_editor relative-caret-position="474">
-                <caret line="714" column="0" selection-start-line="714" selection-start-column="0" selection-end-line="714" selection-end-column="0" />
+              <first_editor relative-caret-position="365">
+                <caret line="258" column="11" selection-start-line="258" selection-start-column="11" selection-end-line="258" selection-end-column="11" />
                 <folding />
               </first_editor>
               <second_editor>
@@ -447,13 +447,6 @@
       <option name="presentableId" value="Default" />
       <updated>1505978003244</updated>
     </task>
-    <task id="LOCAL-00004" summary="titlelayout">
-      <created>1505979480999</created>
-      <option name="number" value="00004" />
-      <option name="presentableId" value="LOCAL-00004" />
-      <option name="project" value="LOCAL" />
-      <updated>1505979480999</updated>
-    </task>
     <task id="LOCAL-00005" summary="titlelayout">
       <created>1505979617111</created>
       <option name="number" value="00005" />
@@ -790,7 +783,14 @@
       <option name="project" value="LOCAL" />
       <updated>1506403281708</updated>
     </task>
-    <option name="localTasksCounter" value="53" />
+    <task id="LOCAL-00053" summary="v1.0.7doc">
+      <created>1506403612019</created>
+      <option name="number" value="00053" />
+      <option name="presentableId" value="LOCAL-00053" />
+      <option name="project" value="LOCAL" />
+      <updated>1506403612020</updated>
+    </task>
+    <option name="localTasksCounter" value="54" />
     <servers />
   </component>
   <component name="ToolWindowManager">
@@ -1128,8 +1128,8 @@
     <entry file="file://$PROJECT_DIR$/About-SD-Util.md">
       <provider selected="true" editor-type-id="split-provider[text-editor;MarkdownPreviewEditor]">
         <state split_layout="SPLIT">
-          <first_editor relative-caret-position="474">
-            <caret line="714" column="0" selection-start-line="714" selection-start-column="0" selection-end-line="714" selection-end-column="0" />
+          <first_editor relative-caret-position="365">
+            <caret line="258" column="11" selection-start-line="258" selection-start-column="11" selection-end-line="258" selection-end-column="11" />
             <folding />
           </first_editor>
           <second_editor>

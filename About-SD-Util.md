@@ -255,7 +255,7 @@
     </tr>
 </table>
 
-<h2 name="sdbitmaputil" id="sdbitmaputil">SDBitmapUtil说明文档</h2>
+<h2 name="sdbitmaputil" id="sdbitmaputil">BitmapUtil说明文档</h2>
     <table>
             <tr>
                 <th colspan="2">SDBitmapUtil</th>
