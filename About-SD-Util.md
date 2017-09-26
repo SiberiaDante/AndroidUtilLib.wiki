@@ -3,13 +3,21 @@
 </h1>
 
 * [SDActivityUtil](#sdactivityutil)
+
 * [SDAppUtil](#sdapputil)
+
 * [SDBitmapUtil](#sdbitmaputil)
+
 * [SDClearUtil](#sdclearutil)
+
 * [SDCloseUtil](#sdcloseutil)
+
 * [SDCrashHandlerUtil](#sdcrashhandlerutil)
+
 * [SDDateUtil](#sddateutil)
+
 * [SDEncryptUtil](#sdencryptutil)
+
 * [SDFileUtil](#sdfileutil)
 
 <h2 <a href="#sdactivityutil">SDActivityUtil</a></h2>
@@ -715,106 +723,85 @@
         </tr>
     </table>
 
-* [DateUtil] ：时间、日期转换
-    * getSDFTime(String str, String format):支持输出各种格式的日期、时间
-    * date2TimeStamp(String date_str, String format):日期格式字符串转换成时间戳
-    * getTimeStamp():取得当前时间戳（精确到秒）
-* [EncryptUtil] :加密算法相关工具类
-    * encryptMD5StrLow32(String str)：生成MD5 32位小写密文
-    * encryptMD5StrUp32(String str):生成MD5 32位大写
-* [FileUtil] :文件处理相关工具类
-    * getFileByPath(String filePath)：根据路径获取文件
-    * isFileExists(String filePath)：根据路径判断文件是否存在
-    * isFileExists(File file)：根据文件判断文件是否存在
-    * rename(String filePath, String newName):重命名文件
-    * rename(File file, String newName)：重命名文件
-    * isDir(String dirPath):根据路径判断是否为目录/文件夹
-    * isDir(File file)：根据文件判断是否为目录/文件夹
-    * isFile(String filePath)：根据路径判断是否为文件
-    * isFile(File file)：根据文件判断是否为文件
-    * createOrIsExistsDir(String dirPath):根据路径判断目录是否存在，存在返回true，不存在则创建目录
-    * createOrIsExistsDir(File file)：根据目录判断目录是否存在，存在返回true，不存在则创建目录
-    * createOrIsExistsFile(String filePath)：根据路径判断文件是否存在，存在返回true，不存在则创建文件
-    * createOrIsExistsFile(File file)：根据文件判断文件是否存在，存在返回true，不存在则创建文件
-    * createFileByDeleteOldFile(String filePath):判断文件是否存在，存在则先删除，再创建
-    * createFileByDeleteOldFile(File file) ：判断文件是否存在，存在则先删除，再创建
-* [IntentUtil]
-* [LogUtil] ：日志打印控制工具类
-* [NetWorkUtil] :网络连接、类型等
-    * isNetWorkConnected()：判断网络是否连接
-    * isWifiConnected()：判断是否无线连接
-    * is4GConnected()：判断是否4G连接
-    * getNetworkState()：获取连接网络的状态类型
-    * openNetworkSettings():打开网络设置面板
-* [NumberUtil] :数字工具类
-    * isNumeric(String str):是否全为数字
-* [ProcessUtil]
-* [ScreenUtil] :屏幕相关工具类
-    * getDensity(Activity activity)：dp/px转换的倍率
-    * getScreenWidthPx(Activity activity)：取屏幕的宽 单位：px
-    * getScreenHeightPx(Activity activity)：获取屏幕的高 单位：px
-    * getScreenWidthDp(Activity activity)：获取屏幕的宽 单位：dp
-    * getScreenHeightDp(Activity activity)：获取屏幕的高 单位：dp
-    * setStatusTranslucent(Activity activity):设置状态栏透明
-    * setNavigationTranslucent(Activity activity)：设置导航栏透明
-    * setTranslucent(Activity activity)：设置导航栏和状态栏同时透明
-    * setFullScreen(Activity activity) ：设置页面全屏
-    * getStatusBarHeight()：计算手机状态栏的高度
-* [SDCardUtil]
-* [ShellUtils]
-* [SPUtil] ：SharedPreference的封装，用来储存数据([使用:sample/src/constants/AppInfo.java])
-* [StringUtil] :字符处理相关工具类
-    * toSBC(String text):半角转换为全角
-    * removeSpecialString(String str):去除特殊字符或将所有中文标号替换为英文标号
-    * isHaveString(String str1, String str2)：str1 中是否包含str2
-* [ToastUtil] :toast吐司工具类(看下代码自己就可以用Toast写出各种各样的界面）
-    * toast(String content):常用的单例Toast
-    * showSingletonLong(String content)：Toast文本，单例，长时间
-    * showSingletonShort(String content)：Toast文本，单例，短时间
-    * showTextShort(String content)：Toast文本，非单例，短时间
-    * showTextLong(String content)：Toast文本，非单例，长时间
-    * showSingletonText(String content,int duration,int position ):Toast文本，自定义时长、位置
-    * showSNBacText(String content, int duration, int position)：Toast 无背景透明的文本
-    * showSingletonImageCenter(int resId, int duration): Toast一张图片，单例，居中
-    * showImageCenter(int resId,int duration)：Toast一张图片，非单例，居中
-    * showSingletonImage(int resId, int duration, int position):Toast一张图片，单例，自定义位置
-    * showImage(int resId, int duration, int position)：Toast一张图片，非单例，自定义位置
-    * showImage(Bitmap bitmap, int duration, int position):Toast一张图片，非单例，自定义位置
-    * showITSingleton(int resId, String content, int duration, int position)：Toast图文，单例，自定义时长，自定义位置
-    * showIT(int resId, String content, int duration, int position)：Toast图文，非单例，自定义时长，自定义位置
-    * showLines(List<String> contents, int size):Toast 多行文本 非单例
-    * showSingletonLines(List<String> contents, int size):Toast 多行文本 单例
-    * showLayout(View view, int duration, int position):Toast 自定义布局 非单例
-    * howSingletonLayout(View view, int duration, int position):Toast 自定义布局 单例
-    * showThread(String url)：异步线程下载图片并Toast
-    * cancel():取消一个Toast，当弹出多个toast时，只会在最后一次toast被创建时取消
-    * cancelAll():取消创建的所有的toast
-* [TransitionTools] :dp、px转换
-    * getDensity():屏幕设备屏幕dip
-    * dip2px( float dipValue): dp转px
-    * dp2px( float dpValue): dp转px-API方法转
-    * px2dip( float pxValue): px转dp
-    * px2sp( float pxValue)：px转sp
-    * sp2px( float spValue): sp转px
+<!-- * [DateUtil] ：时间、日期转换 -->
+    <!-- * getSDFTime(String str, String format):支持输出各种格式的日期、时间 -->
+    <!-- * date2TimeStamp(String date_str, String format):日期格式字符串转换成时间戳 -->
+    <!-- * getTimeStamp():取得当前时间戳（精确到秒） -->
+<!-- * [EncryptUtil] :加密算法相关工具类 -->
+    <!-- * encryptMD5StrLow32(String str)：生成MD5 32位小写密文 -->
+    <!-- * encryptMD5StrUp32(String str):生成MD5 32位大写 -->
+<!-- * [FileUtil] :文件处理相关工具类 -->
+    <!-- * getFileByPath(String filePath)：根据路径获取文件 -->
+    <!-- * isFileExists(String filePath)：根据路径判断文件是否存在 -->
+    <!-- * isFileExists(File file)：根据文件判断文件是否存在 -->
+    <!-- * rename(String filePath, String newName):重命名文件 -->
+    <!-- * rename(File file, String newName)：重命名文件 -->
+    <!-- * isDir(String dirPath):根据路径判断是否为目录/文件夹 -->
+    <!-- * isDir(File file)：根据文件判断是否为目录/文件夹 -->
+    <!-- * isFile(String filePath)：根据路径判断是否为文件 -->
+    <!-- * isFile(File file)：根据文件判断是否为文件 -->
+    <!-- * createOrIsExistsDir(String dirPath):根据路径判断目录是否存在，存在返回true，不存在则创建目录 -->
+    <!-- * createOrIsExistsDir(File file)：根据目录判断目录是否存在，存在返回true，不存在则创建目录 -->
+    <!-- * createOrIsExistsFile(String filePath)：根据路径判断文件是否存在，存在返回true，不存在则创建文件 -->
+    <!-- * createOrIsExistsFile(File file)：根据文件判断文件是否存在，存在返回true，不存在则创建文件 -->
+    <!-- * createFileByDeleteOldFile(String filePath):判断文件是否存在，存在则先删除，再创建 -->
+    <!-- * createFileByDeleteOldFile(File file) ：判断文件是否存在，存在则先删除，再创建 -->
+<!-- * [IntentUtil] -->
+<!-- * [LogUtil] ：日志打印控制工具类 -->
+<!-- * [NetWorkUtil] :网络连接、类型等 -->
+    <!-- * isNetWorkConnected()：判断网络是否连接 -->
+    <!-- * isWifiConnected()：判断是否无线连接 -->
+    <!-- * is4GConnected()：判断是否4G连接 -->
+    <!-- * getNetworkState()：获取连接网络的状态类型 -->
+    <!-- * openNetworkSettings():打开网络设置面板 -->
+<!-- * [NumberUtil] :数字工具类 -->
+    <!-- * isNumeric(String str):是否全为数字 -->
+<!-- * [ProcessUtil] -->
+<!-- * [ScreenUtil] :屏幕相关工具类 -->
+    <!-- * getDensity(Activity activity)：dp/px转换的倍率 -->
+    <!-- * getScreenWidthPx(Activity activity)：取屏幕的宽 单位：px -->
+    <!-- * getScreenHeightPx(Activity activity)：获取屏幕的高 单位：px -->
+    <!-- * getScreenWidthDp(Activity activity)：获取屏幕的宽 单位：dp -->
+    <!-- * getScreenHeightDp(Activity activity)：获取屏幕的高 单位：dp -->
+    <!-- * setStatusTranslucent(Activity activity):设置状态栏透明 -->
+    <!-- * setNavigationTranslucent(Activity activity)：设置导航栏透明 -->
+    <!-- * setTranslucent(Activity activity)：设置导航栏和状态栏同时透明 -->
+    <!-- * setFullScreen(Activity activity) ：设置页面全屏 -->
+    <!-- * getStatusBarHeight()：计算手机状态栏的高度 -->
+<!-- * [SDCardUtil] -->
+<!-- * [ShellUtils] -->
+<!-- * [SPUtil] ：SharedPreference的封装，用来储存数据([使用:sample/src/constants/AppInfo.java]) -->
+<!-- * [StringUtil] :字符处理相关工具类 -->
+    <!-- * toSBC(String text):半角转换为全角 -->
+    <!-- * removeSpecialString(String str):去除特殊字符或将所有中文标号替换为英文标号 -->
+    <!-- * isHaveString(String str1, String str2)：str1 中是否包含str2 -->
+<!-- * [ToastUtil] :toast吐司工具类(看下代码自己就可以用Toast写出各种各样的界面） -->
+    <!-- * toast(String content):常用的单例Toast -->
+    <!-- * showSingletonLong(String content)：Toast文本，单例，长时间 -->
+    <!-- * showSingletonShort(String content)：Toast文本，单例，短时间 -->
+    <!-- * showTextShort(String content)：Toast文本，非单例，短时间 -->
+    <!-- * showTextLong(String content)：Toast文本，非单例，长时间 -->
+    <!-- * showSingletonText(String content,int duration,int position ):Toast文本，自定义时长、位置 -->
+    <!-- * showSNBacText(String content, int duration, int position)：Toast 无背景透明的文本 -->
+    <!-- * showSingletonImageCenter(int resId, int duration): Toast一张图片，单例，居中 -->
+    <!-- * showImageCenter(int resId,int duration)：Toast一张图片，非单例，居中 -->
+    <!-- * showSingletonImage(int resId, int duration, int position):Toast一张图片，单例，自定义位置 -->
+    <!-- * showImage(int resId, int duration, int position)：Toast一张图片，非单例，自定义位置 -->
+    <!-- * showImage(Bitmap bitmap, int duration, int position):Toast一张图片，非单例，自定义位置 -->
+    <!-- * showITSingleton(int resId, String content, int duration, int position)：Toast图文，单例，自定义时长，自定义位置 -->
+    <!-- * showIT(int resId, String content, int duration, int position)：Toast图文，非单例，自定义时长，自定义位置 -->
+    <!-- * showLines(List<String> contents, int size):Toast 多行文本 非单例 -->
+    <!-- * showSingletonLines(List<String> contents, int size):Toast 多行文本 单例 -->
+    <!-- * showLayout(View view, int duration, int position):Toast 自定义布局 非单例 -->
+    <!-- * howSingletonLayout(View view, int duration, int position):Toast 自定义布局 单例 -->
+    <!-- * showThread(String url)：异步线程下载图片并Toast -->
+    <!-- * cancel():取消一个Toast，当弹出多个toast时，只会在最后一次toast被创建时取消 -->
+    <!-- * cancelAll():取消创建的所有的toast -->
+<!-- * [TransitionTools] :dp、px转换 -->
+    <!-- * getDensity():屏幕设备屏幕dip -->
+    <!-- * dip2px( float dipValue): dp转px -->
+    <!-- * dp2px( float dpValue): dp转px-API方法转 -->
+    <!-- * px2dip( float pxValue): px转dp -->
+    <!-- * px2sp( float pxValue)：px转sp -->
+    <!-- * sp2px( float spValue): sp转px -->
 <h2> <a name="sdfileutil">SDFileUtil</a></h2>
-
-
-<!--  util-->
-[ActivityUtil]:https://github.com/SibreiaDante/SiberiaDanteLib/blob/master/siberiadante/src/main/java/com/siberiadante/lib/util/ActivityUtil.java
-[AppUtil]:https://github.com/SibreiaDante/SiberiaDanteLib/blob/master/siberiadante/src/main/java/com/siberiadante/lib/util/AppUtil.java
-[ClearUtil]:https://github.com/SibreiaDante/SiberiaDanteLib/blob/master/siberiadante/src/main/java/com/siberiadante/lib/util/ClearUtil.java
-[CloseUtil]:https://github.com/SibreiaDante/SiberiaDanteLib/blob/master/siberiadante/src/main/java/com/siberiadante/lib/util/CloseUtil.java
-[DateUtil]:https://github.com/SibreiaDante/SiberiaDanteLib/blob/master/siberiadante/src/main/java/com/siberiadante/lib/util/DateUtil.java
-[EncryptUtil]:https://github.com/SibreiaDante/SiberiaDanteLib/blob/master/siberiadante/src/main/java/com/siberiadante/lib/util/EncryptUtil.java
-[FileUtil]:https://github.com/SibreiaDante/SiberiaDanteLib/blob/master/siberiadante/src/main/java/com/siberiadante/lib/util/FileUtil.java
-[IntentUtil]:https://github.com/SibreiaDante/SiberiaDanteLib/blob/master/siberiadante/src/main/java/com/siberiadante/lib/util/IntentUtil.java
-[LogUtil]:https://github.com/SibreiaDante/SiberiaDanteLib/blob/master/siberiadante/src/main/java/com/siberiadante/lib/util/LogUtil.java
-[NetWorkUtil]:https://github.com/SibreiaDante/SiberiaDanteLib/blob/master/siberiadante/src/main/java/com/siberiadante/lib/util/NetWorkUtil.java
-[NumberUtil]:https://github.com/SibreiaDante/SiberiaDanteLib/blob/master/siberiadante/src/main/java/com/siberiadante/lib/lib/util/NumberUtil.java
-
-[ScreenUtil]:https://github.com/SibreiaDante/SiberiaDanteLib/blob/master/siberiadante/src/main/java/com/siberiadante/lib/util/ScreenUtil.java
-[StringUtil]:https://github.com/SibreiaDante/SiberiaDanteLib/blob/master/siberiadante/src/main/java/com/siberiadante/lib/util/StringUtil.java
-[TransitionTools]:https://github.com/SibreiaDante/SiberiaDanteLib/blob/master/siberiadante/src/main/java/com/siberiadante/lib/util/TransitionTools.java
-[ToastUtil]:https://github.com/SibreiaDante/SiberiaDanteLib/blob/master/siberiadante/src/main/java/com/siberiadante/lib/util/ToastUtil.java
-
-
