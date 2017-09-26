@@ -362,16 +362,152 @@
                 <td>Bitmap转为圆角图片</td>
             </tr>
             <tr>
-                <td></td>
+                <td>rotateBitmap(int angle, Bitmap bitmap)</td>
+                <td>旋转图片</td>
+            </tr>
+            <tr>
+                <td>rotateBitmap(final Bitmap bitmap, final int degrees, final float px, final float py)</td>
+                <td>旋转图片</td>
+            </tr>
+            <tr>
+                <td>rotateBitmap(final Bitmap bitmap, final int degrees, final float px, final float py, final boolean recycle)</td>
+                <td>旋转图片</td>
+            </tr>
+            <tr>
+                <td>scale(final Bitmap src, final int newWidth, final int newHeight)</td>
+                <td>缩放图片到指定宽高</td>
+            </tr>
+            <tr>
+                <td>scale(final Bitmap src, final int newWidth, final int newHeight, final boolean recycle)</td>
+                <td>缩放图片到指定宽高</td>
+            </tr>
+            <tr>
+                <td>scale(final Bitmap src, final float scaleWidth, final float scaleHeight)</td>
+                <td>缩放图片到指定倍数</td>
+            </tr>
+            <tr>
+                <td>scale(final Bitmap src, final float scaleWidth, final float scaleHeight, final boolean recycle) </td>
+                <td>缩放图片到指定倍数</td>
+            </tr>
+            <tr>
+                <td>clip(final Bitmap src, final int x, final int y, final int width, final int height)</td>
+                <td>裁剪图片</td>
+            </tr>
+            <tr>
+                <td>clip(final Bitmap src, final int x, final int y, final int width, final int height, final boolean recycle)</td>
+                <td>裁剪图片</td>
+            </tr>
+            <tr>
+                <td>skew(final Bitmap src, final float kx, final float ky)</td>
+                <td>倾斜图片</td>
+            </tr>
+            <tr>
+                <td>skew(final Bitmap src, final float kx, final float ky, final boolean recycle)</td>
+                <td>倾斜图片</td>
+            </tr>
+            <tr>
+                <td>skew(final Bitmap src, final float kx, final float ky, final float px, final float py)</td>
+                <td>倾斜图片</td>
+            </tr>
+            <tr>
+                <td>skew(final Bitmap src, final float kx, final float ky, final float px, final float py, final boolean recycle) </td>
+                <td>倾斜图片</td>
+            </tr>
+            <tr>
+                <td>getBitmap(final File file)</td>
+                <td>获取bitmap</td>
+            </tr>
+            <tr>
+                <td>getBitmap(final String filePath)</td>
+                <td>获取bitmap</td>
+            </tr>
+            <tr>
+                <td>getBitmap(final InputStream is)</td>
+                <td>获取bitmap</td>
+            </tr>
+            <tr>
+                <td>getBitmap(final byte[] data, final int offset)</td>
+                <td>获取bitmap</td>
+            </tr>
+            <tr>
+                <td>getBitmap(@DrawableRes final int resId)</td>
+                <td>获取bitmap</td>
+            </tr>
+            <tr>
+                <td>getBitmap(final FileDescriptor fd)</td>
+                <td>获取bitmap</td>
+            </tr>
+            <tr>
+                <td>readPictureDegree(String path)</td>
+                <td>获取图片旋转角度</td>
+            </tr>
+            <tr>
+                <td>addCornerBorder(final Bitmap src,@IntRange(from = 1) final int borderSize,@ColorInt final int color,@FloatRange(from = 0) final float cornerRadius)</td>
+                <td>添加圆角边框</td>
+            </tr>
+            <tr>
+                <td>addCornerBorder(final Bitmap src,@IntRange(from = 1) final int borderSize,@ColorInt final int color,@FloatRange(from = 0) final float cornerRadius,final boolean recycle)</td>
+                <td>添加圆角边框</td>
+            </tr>
+            <tr>
+                <td>ddCircleBorder(final Bitmap src,@IntRange(from = 1) final int borderSize,@ColorInt final int color)</td>
+                <td>添加圆形边框</td>
+            </tr>
+            <tr>
+                <td>addCircleBorder(final Bitmap src,@IntRange(from = 1) final int borderSize, @ColorInt final int color,final boolean recycle)</td>
+                <td>添加圆形边框</td>
+            </tr>
+            <tr>
+                <td>addBorder(final Bitmap src,@IntRange(from = 1) final int borderSize, @ColorInt final int color,final boolean isCircle, final float cornerRadius,final boolean recycle)</td>
+                <td>添加边框</td>
+            </tr>
+            <tr>
+                <td>addReflection(final Bitmap src, final int reflectionHeight)</td>
+                <td>添加倒影</td>
+            </tr>
+            <tr>
+                <td>addReflection(final Bitmap src,final int reflectionHeight,final boolean recycle)</td>
+                <td>添加倒影</td>
+            </tr>
+            <tr>
+                <td>addTextWatermark(final Bitmap src,final String content, final int textSize,@ColorInt final int color, final float x,final float y) </td>
+                <td>添加文字水印</td>
+            </tr>
+            <tr>
+                <td>addTextWatermark(final Bitmap src,final String content,final float textSize,@ColorInt final int color,final float x,final float y,final boolean recycle)</td>
+                <td>添加文字水印</td>
+            </tr>
+            <tr>
+                <td>addImageWatermark(final Bitmap src,
+                                      final Bitmap watermark,
+                                      final int x, final int y,
+                                      final int alpha) </td>
                 <td></td>
             </tr>
             <tr>
-                <td></td>
-                <td></td>
+                <td>addImageWatermark(final Bitmap src,
+                                      final Bitmap watermark,
+                                      final int x,
+                                      final int y,
+                                      final int alpha,
+                                      final boolean recycle)</td>
+                <td>添加图片水印</td>
             </tr>
             <tr>
-                <td></td>
-                <td></td>
+                <td>toAlpha(final Bitmap src)</td>
+                <td>转为alpha位图</td>
+            </tr>
+            <tr>
+                <td>toAlpha(final Bitmap src, final Boolean recycle)</td>
+                <td>转为alpha位图</td>
+            </tr>
+            <tr>
+                <td>toGray(final Bitmap src)</td>
+                <td>转为灰度图片</td>
+            </tr>
+            <tr>
+                <td>toGray(final Bitmap src, final boolean recycle)</td>
+                <td>转为灰度图片</td>
             </tr>
             <tr>
                 <td></td>
