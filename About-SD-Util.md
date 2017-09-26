@@ -12,6 +12,8 @@
 * [SDEncryptUtil](#sdencryptutil)
 * [SDFileUtil](#sdfileutil)
 
+<h2 <a href="#sdactivityutil">SDActivityUtil</a></h2>
+
 <h2 name="sdactivityutil" id="sdactivityutil">SDActivityUtil:页面工具类</h2>
     <table>
         <tr>
@@ -646,51 +648,7 @@
             </tr>
             <tr>
                 <td>calculateInSampleSize(final BitmapFactory.Options options, final int maxWidth, final int maxHeight)</td>
-                <td></td>
-            </tr>
-            <tr>
-                <td></td>
-                <td></td>
-            </tr>
-            <tr>
-                <td></td>
-                <td></td>
-            </tr>
-            <tr>
-                <td></td>
-                <td></td>
-            </tr>
-            <tr>
-                <td></td>
-                <td></td>
-            </tr>
-            <tr>
-                <td></td>
-                <td></td>
-            </tr>
-            <tr>
-                <td></td>
-                <td></td>
-            </tr>
-            <tr>
-                <td></td>
-                <td></td>
-            </tr>
-            <tr>
-                <td></td>
-                <td></td>
-            </tr>
-            <tr>
-                <td></td>
-                <td></td>
-            </tr>
-            <tr>
-                <td></td>
-                <td></td>
-            </tr>
-            <tr>
-                <td></td>
-                <td></td>
+                <td>计算采样大小</td>
             </tr>
     </table>
 
