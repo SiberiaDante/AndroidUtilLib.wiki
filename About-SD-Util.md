@@ -20,9 +20,6 @@
 
 * [SDFileUtil](#sdfileutil)
 
-<h2 <a href="#sdactivityutil">SDActivityUtil</a></h2>
-<h2 <a href="#sdfileutil">SDFileUtil</a></h2>
-<h2 <a href="#sdbitmaputil">SDBitmapUtil</a></h2>
 
 <h2 name="sdactivityutil" id="sdactivityutil">SDActivityUtil:页面工具类</h2>
     <table>
@@ -723,6 +720,12 @@
         </tr>
     </table>
 
+<h2 name="sddateutil" id="sddateutil">SDDateUtil说明文档</h2>
+
+<h2 name="sdencryptutil" id="sdencryptutil">SDEncryptUtil说明文档</h2>
+
+<h2 name="sdfileutil" id="sdfileutil">SDFileUtil说明文档</h2>
+
 <!-- * [DateUtil] ：时间、日期转换 -->
     <!-- * getSDFTime(String str, String format):支持输出各种格式的日期、时间 -->
     <!-- * date2TimeStamp(String date_str, String format):日期格式字符串转换成时间戳 -->
@@ -804,4 +807,3 @@
     <!-- * px2dip( float pxValue): px转dp -->
     <!-- * px2sp( float pxValue)：px转sp -->
     <!-- * sp2px( float spValue): sp转px -->
-<h2> <a name="sdfileutil">SDFileUtil</a></h2>
