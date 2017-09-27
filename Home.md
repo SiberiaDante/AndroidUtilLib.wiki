@@ -1,7 +1,6 @@
 # SiberiaDanteLib
 
 > [版本更新说明](https://github.com/SiberiaDante/SiberiaDanteLib/blob/d30aec89d5a4972db5ee018a0f9127641b18f8a0/doc/VERSION_UPDATE.md)
-
 ## SD-view
 ### <a href="https://github.com/SiberiaDante/SiberiaDanteLib/wiki/About-SD-Dialog">SD-Dialog</a>
 
@@ -37,7 +36,7 @@
 </table>
 
 ### <a href="https://github.com/SiberiaDante/SiberiaDanteLib/wiki/About-SD-TitleBar">SD-TitleBar</a>
-<table align="left">
+<table  align="left">
     <tr>
         <th colspan="2" style="color:red">标题栏</th>
     </tr>
@@ -63,6 +62,10 @@
     <tr>
         <td>QQStepView</td>
         <td> 自定义View实现仿QQ运动步数功能</td>
+    </tr>
+    <tr>
+        <td></td>
+        <td></td>
     </tr>
 </table>
 
@@ -139,7 +142,7 @@
         <td>图片处理相关工具类</td>
     </tr>
     <tr>
-        <td>SDClearUtil</td>
+        <td>SDCleanUtil</td>
         <td>清除缓存、数据、文件、数据库等相关工具类</td>
     </tr>
     <tr>
@@ -149,6 +152,10 @@
     <tr>
         <td>CrashHandler</td>
         <td>Crash异常处理等相关工具类</td>
+    </tr>
+    <tr>
+        <td>SDDataUtil</td>
+        <td>对象处理相关类</td>
     </tr>
     <tr>
         <td>SDDateUtil</td>
@@ -185,6 +192,10 @@
     <tr>
         <td>SDNumberUtil</td>
         <td>数字工具类</td>
+    </tr>
+    <tr>
+        <td>SDPhoneUtil</td>
+        <td>手机设备相关处理工具类</td>
     </tr>
     <tr>
         <td>SDProcessUtil</td>
@@ -231,6 +242,7 @@
         <td></td>
     </tr>
 </table>
+
 
  参考:https://github.com/Blankj/AndroidUtilCode
 
