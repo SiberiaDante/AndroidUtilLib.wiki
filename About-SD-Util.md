@@ -29,7 +29,8 @@
 * [SDTransitionUtil](#sdtransitionutil)
 
 <h2 name="sdactivityutil" id="sdactivityutil">SDActivityUtil:页面工具类</h2>
-<h2> <span id="sdactivityutil">SDActivityUtil:页面工具类</span></h2>
+
+<span id="sdactivityutil">SDActivityUtil:页面工具类</span>
 
     <table>
         <tr>
@@ -76,7 +77,8 @@
     </table>
 
 <h2 name="sdapputil" id="sdapputil">SDAppUtil</h2>
-<h2> <span id="sdapputil">SDAppUtil</span></h2>
+
+<span id="sdapputil">SDAppUtil</span>
 
     <table>
         <tr>
