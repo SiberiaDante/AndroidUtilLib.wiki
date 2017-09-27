@@ -20,6 +20,7 @@
 * [SDNumberUtil](#sdnumberutil)
 * [SDPhoneUtil](#sdphoneutil)
 * [SDProcessUtil](#sdprocessutil)
+* [SDRegexUtil](#sdregexutil)
 * [SDScreenUtil](#sdscreenutil)
 * [SDShellUtil](#sdshellutil)
 * [SDSnackBarUtil](#sdsnackbarutil)
@@ -800,6 +801,10 @@
             <td>getStrToSDFTime(String str, String format)</td>
             <td>时间戳转format格式时间</td>
         </tr>
+         <tr>
+            <td>getConstellation(int month, int day)</td>
+            <td>根据日期判断星座</td>
+        </tr>
     </table>
 
 <h2 name="sdencryptutil" id="sdencryptutil">SDEncryptUtil说明文档</h2>
@@ -914,6 +919,14 @@
         </tr>
     </table>
 
+<h2 name="sdregexutil" id="sdregexutil">SDRegexUtil说明文档</h2>
+    <table>
+        <tr>
+            <td></td>
+            <td></td>
+        </tr>
+    </table>
+
 <h2 name="sdscreenutil" id="sdscreenutil">SDScreenUtil说明文档</h2>
     <table>
         <tr>
@@ -1014,6 +1027,7 @@
             <td>去除特殊字符或将所有中文标号替换为英文标号</td>
         </tr>
     </table>
+
 <h2 name="sdtoastutil" id="sdtoastutil">SDToastUtil说明文档</h2>
     <table>
         <tr>
@@ -1023,4 +1037,186 @@
     </table>
 
 <h2 name="sdtransitionutil" id="sdtransitionutil">SDTransitionUtil说明文档</h2>
+    <table>
+        <tr>
+            <td>getDensity(Activity activity)</td>
+            <td>获取屏幕密度</td>
+        </tr>
+        <tr>
+            <td>getDensityDpi(Activity activity)</td>
+            <td>获取屏幕密度Dpi</td>
+        </tr>
+        <tr>
+            <td>dip2px(float dipValue)</td>
+            <td>dip转为px</td>
+        </tr>
+        <tr>
+            <td>px2dip(float pxValue)</td>
+            <td>px转为dip</td>
+        </tr>
+        <tr>
+            <td>sp2px(float spValue)</td>
+            <td>sp转为px值</td>
+        </tr>
+        <tr>
+            <td>px2sp(float pxValue)</td>
+            <td>px转为sp值</td>
+        </tr>
+        <tr>
+            <td>dp2px(float dpValue)</td>
+            <td>Api方法转换</td>
+        </tr>
+        <tr>
+            <td>getAmountValue(String value)</td>
+            <td>金额格式化</td>
+        </tr>
+        <tr>
+            <td>getRoundUp(double value, int digit)</td>
+            <td>四舍五入</td>
+        </tr>
+        <tr>
+            <td>getRoundUp(String value, int digit)</td>
+            <td>四舍五入</td>
+        </tr>
+        <tr>
+            <td>getPercentValue(double value)</td>
+            <td>获取百分比（乘100,保留两位小数）</td>
+        </tr>
+        <tr>
+            <td>getPercentValue(double value, int digit)</td>
+            <td> 获取百分比（乘100）</td>
+        </tr>
+        <tr>
+            <td>stringToInt(String str)</td>
+            <td>字符串转换成整数 ,字符串为空时return 0</td>
+        </tr>
+        <tr>
+            <td>stringToIntArray(String s)</td>
+            <td>字符串转换成整型数组</td>
+        </tr>
+        <tr>
+            <td>stringToLong(String str)</td>
+            <td>字符串转换成long ,字符串为空时 return 0</td>
+        </tr>
+        <tr>
+            <td>stringToDouble(String str)</td>
+            <td>字符串转换成double ,字符串为空时 return 0</td>
+        </tr>
+        <tr>
+            <td>stringToFloat(String str)</td>
+            <td>字符串转换成浮点型 Float,字符串为空时 return 0</td>
+        </tr>
+        <tr>
+            <td>format2Decimals(String str)</td>
+            <td>将字符串格式化为带两位小数的字符串</td>
+        </tr>
+        <tr>
+            <td>StringToInputStream(String str)</td>
+            <td>字符串转InputStream</td>
+        </tr>
+        <tr>
+            <td>upperFirstLetter(String s)</td>
+            <td>首字母大写</td>
+        </tr>
+        <tr>
+            <td>lowerFirstLetter(String s)</td>
+            <td>首字母小写</td>
+        </tr>
+        <tr>
+            <td>reverse(String s)</td>
+            <td>反转字符串</td>
+        </tr>
+        <tr>
+            <td>toDBC(String s)</td>
+            <td>转化为半角字符</td>
+        </tr>
+        <tr>
+            <td>toSBC(String s)</td>
+            <td>转化为全角字符</td>
+        </tr>
+        <tr>
+            <td>oneCN2ASCII(String s) </td>
+            <td>单个汉字转成ASCII码</td>
+        </tr>
+        <tr>
+            <td>oneCN2PY(String s)</td>
+            <td>单个汉字转成拼音</td>
+        </tr>
+        <tr>
+            <td>getPYFirstLetter(String s)</td>
+            <td>获得第一个汉字首字母</td>
+        </tr>
+        <tr>
+            <td>cn2PY(String s)</td>
+            <td>中文转拼音</td>
+        </tr>
+        <tr>
+            <td>hexString2Bytes(String hexString)</td>
+            <td>hexString转byteArr</td>
+        </tr>
+        <tr>
+            <td>hex2Dec(char hexChar)</td>
+            <td>单个字符转int</td>
+        </tr>
+        <tr>
+            <td>chars2Bytes(char[] chars)</td>
+            <td>charArr转byteArr</td>
+        </tr>
+        <tr>
+            <td>bytes2Chars(byte[] bytes)</td>
+            <td>byteArr转charArr</td>
+        </tr>
+        <tr>
+            <td>byte2Size(long byteNum, SDConstants.MemoryUnit unit)</td>
+            <td>以unit为单位的字节数转size</td>
+        </tr>
+        <tr>
+            <td>size2Byte(long size, SDConstants.MemoryUnit unit) </td>
+            <td>以unit为单位的size转字节数</td>
+        </tr>
+        <tr>
+            <td>byte2FitSize(long byteNum)</td>
+            <td>字节数转合适大小保留3位小数</td>
+        </tr>
+        <tr>
+            <td>input2OutputStream(InputStream is)</td>
+            <td>inputStream转outputStream</td>
+        </tr>
+        <tr>
+            <td>inputStream2Bytes(InputStream is)</td>
+            <td>inputStream转byteArr</td>
+        </tr>
+        <tr>
+            <td>bytes2InputStream(byte[] bytes)</td>
+            <td>byteArr转inputStream</td>
+        </tr>
+        <tr>
+            <td>outputStream2Bytes(OutputStream out)</td>
+            <td>outputStream转byteArr</td>
+        </tr>
+        <tr>
+            <td>bytes2OutputStream(byte[] bytes)</td>
+            <td>byteArr转outputStream</td>
+        </tr>
+        <tr>
+            <td>inputStream2String(InputStream is, String charsetName)</td>
+            <td>inputStream按编码格式转string</td>
+        </tr>
+        <tr>
+            <td>string2InputStream(String string, String charsetName)</td>
+            <td><string按编码格式转inputStream/td>
+        </tr>
+        <tr>
+            <td>outputStream2String(OutputStream out, String charsetName)</td>
+            <td>outputStream按编码格式转string</td>
+        </tr>
+        <tr>
+            <td>string2OutputStream(String string, String charsetName)</td>
+            <td>string按编码格式转outputStream</td>
+        </tr>
+        <tr>
+            <td>output2InputStream(OutputStream out)</td>
+            <td>outputStream转inputStream</td>
+        </tr>
+    </table>
 

@@ -43,11 +43,11 @@
     </tr>
     <tr>
         <td>SDTitleBar</td>
-        <td>常规的titleBar的封装</td>
+        <td>常规的titleBar的封装,支持xml属性和Java代码设置</td>
     </tr>
     <tr>
         <td>SDTitleLayout</td>
-        <td>常规的能够满足开发需求的标题栏的封装</td>
+        <td>常规的能够满足开发需求的标题栏的封装，仅支持Java代码设置</td>
     </tr>
 </table>
 
@@ -63,10 +63,6 @@
     <tr>
         <td>QQStepView</td>
         <td> 自定义View实现仿QQ运动步数功能</td>
-    </tr>
-    <tr>
-        <td></td>
-        <td></td>
     </tr>
 </table>
 
@@ -193,6 +189,10 @@
     <tr>
         <td>SDProcessUtil</td>
         <td></td>
+    </tr>
+    <tr>
+        <td>SDRegexUtil</td>
+        <td>正则验证相关工具类</td>
     </tr>
     <tr>
         <td>SDScreenUtil</td>
