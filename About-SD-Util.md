@@ -29,9 +29,6 @@
 * [SDTransitionUtil](#sdtransitionutil)
 
 <h2 name="sdactivityutil" id="sdactivityutil">SDActivityUtil:页面工具类</h2>
-
-<span id="sdactivityutil">SDActivityUtil:页面工具类</span>
-
     <table>
         <tr>
             <th colspan="2">SDActivityUtil相关方法</th>
@@ -77,9 +74,6 @@
     </table>
 
 <h2 name="sdapputil" id="sdapputil">SDAppUtil</h2>
-
-<span id="sdapputil">SDAppUtil</span>
-
     <table>
         <tr>
             <th colspan="2">AppUtil</th>
@@ -255,7 +249,6 @@
     </table>
 
 <h2 name="sdbitmaputil" id="sdbitmaputil">BitmapUtil说明文档</h2>
-
     <table>
         <tr>
             <th colspan="2">SDBitmapUtil</th>
