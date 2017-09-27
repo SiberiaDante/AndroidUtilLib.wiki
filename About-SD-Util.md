@@ -1,7 +1,7 @@
 <h1>Util相关说明文档</h1>
 
-* [SDActivityUtil](#sdactivityutil)
-* [SDAppUtil](#sdapputil)
+* [SDActivityUtil](#SDActivityUtil)
+* [SDAppUtil](#SDAppUtil)
 * [SDBitmapUtil](#sdbitmaputil)
 * [SDCleanUtil](#sdclearutil)
 * [SDCloseUtil](#sdcloseutil)
@@ -28,7 +28,7 @@
 * [SDToastUtil](#sdtoastutil)
 * [SDTransitionUtil](#sdtransitionutil)
 
-<h2 name="sdactivityutil" id="sdactivityutil">SDActivityUtil:页面工具类</h2>
+<h2 name="SDActivityUtil" id="SDActivityUtil">SDActivityUtil:页面工具类</h2>
     <table>
         <tr>
             <th colspan="2">SDActivityUtil相关方法</th>
@@ -73,7 +73,7 @@
         </tr>
     </table>
 
-<h2 name="sdapputil" id="sdapputil">SDAppUtil</h2>
+<h2 name="SDAppUtil" id="SDAppUtil">SDAppUtil</h2>
     <table>
         <tr>
             <th colspan="2">AppUtil</th>
