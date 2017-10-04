@@ -24,13 +24,13 @@
             <td>设置组件选中个数</td>
         </tr>
         <tr>
-            <td>ratingBar.setonRateSelectedListener(
-                    new SDRatingBarView.OnRateSelectedListener() {
-                            @Override
-                            public void onRateSelect(int rate) {
-                                SDLogUtil.i("m1Ku", "当前选择级别是" + rate + "级");
-                            }
-                        });
+            <td>ratingBar.setonRateSelectedListener(</br>
+                    new SDRatingBarView.OnRateSelectedListener() {</br>
+                            @Override</br>
+                            public void onRateSelect(int rate) {</br>
+                                SDLogUtil.i( "当前选择个数是" + rate + "个");</br>
+                            }</br>
+                        });</br>
             </td>
             <td>触摸选中组件个数的监听回调</td>
         </tr>
