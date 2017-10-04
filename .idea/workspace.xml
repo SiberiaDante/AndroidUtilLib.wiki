@@ -27,8 +27,8 @@
         <entry file="file://$PROJECT_DIR$/View.md">
           <provider selected="true" editor-type-id="split-provider[text-editor;markdown-preview-editor]">
             <state split_layout="SPLIT">
-              <first_editor relative-caret-position="409">
-                <caret line="32" column="32" selection-start-line="32" selection-start-column="32" selection-end-line="32" selection-end-column="32" />
+              <first_editor relative-caret-position="520">
+                <caret line="54" column="11" selection-start-line="54" selection-start-column="11" selection-end-line="54" selection-end-column="11" />
                 <folding />
               </first_editor>
               <second_editor />
@@ -418,13 +418,6 @@
       <option name="presentableId" value="Default" />
       <updated>1505978003244</updated>
     </task>
-    <task id="LOCAL-00016" summary="titlelayout">
-      <created>1506066973380</created>
-      <option name="number" value="00016" />
-      <option name="presentableId" value="LOCAL-00016" />
-      <option name="project" value="LOCAL" />
-      <updated>1506066973380</updated>
-    </task>
     <task id="LOCAL-00017" summary="titlelayout">
       <created>1506067460987</created>
       <option name="number" value="00017" />
@@ -761,7 +754,14 @@
       <option name="project" value="LOCAL" />
       <updated>1507079457791</updated>
     </task>
-    <option name="localTasksCounter" value="65" />
+    <task id="LOCAL-00065" summary="v1.0.7doc">
+      <created>1507079594731</created>
+      <option name="number" value="00065" />
+      <option name="presentableId" value="LOCAL-00065" />
+      <option name="project" value="LOCAL" />
+      <updated>1507079594731</updated>
+    </task>
+    <option name="localTasksCounter" value="66" />
     <servers />
   </component>
   <component name="ToolWindowManager">
@@ -1226,8 +1226,8 @@
     <entry file="file://$PROJECT_DIR$/View.md">
       <provider selected="true" editor-type-id="split-provider[text-editor;markdown-preview-editor]">
         <state split_layout="SPLIT">
-          <first_editor relative-caret-position="409">
-            <caret line="32" column="32" selection-start-line="32" selection-start-column="32" selection-end-line="32" selection-end-column="32" />
+          <first_editor relative-caret-position="520">
+            <caret line="54" column="11" selection-start-line="54" selection-start-column="11" selection-end-line="54" selection-end-column="11" />
             <folding />
           </first_editor>
           <second_editor />
