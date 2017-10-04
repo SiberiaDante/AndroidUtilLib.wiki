@@ -9,6 +9,10 @@
     * 增加SDPhoneUtil
     * 增加SDRegexUtil
     * 增加SDRegexConstants
+    * 增加SDSkipLoadView
+    * 增加SDShapeChangeView
+    * 增加SDRatingBarView
+    * 增加SDLetterIndexView
 * 1.0.7
     * 增加SDBitmapUtil
     * 增加SDCustomDialog
