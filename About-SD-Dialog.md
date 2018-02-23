@@ -16,16 +16,15 @@
             customDialog.setOnCenterItemClickListener(new SDCustomDialog.OnCustomDialogItemClickListener() {
                 @Override
                 public void OnCustomDialogItemClick(SDCustomDialog dialog, View view) {
-                    switch (view.getId()) {
-                        case R.id.dialog_cancel:
-                            customDialog.dismiss();
-                            SDToast.toast("取消按钮被点击了");
-                            break;
-                        case R.id.dialog_sure:
-                            customDialog.dismiss();
-                            SDToast.toast("确定按钮被点击了");
-                            break;
-                    }
+                //默认不处理，点击按钮直接取消Dialog
+    //            switch (view.getId()) {
+    //                case R.id.dialog_cancel:
+    //                    SDToast.toast("取消按钮被点击了");
+    //                    break;
+    //                case R.id.dialog_sure:
+    //                    SDToast.toast("确定按钮被点击了");
+    //                    break;
+    //            }
                 }
             });
             customDialog.show();
@@ -39,10 +38,12 @@
          *
          * 第一个属性 context
          * 第二个属性 layoutResID    自己定义的布局
-         * 第三个属性 listenedItems  需要设置点击事件的资源id
+         * 第三个属性 listenedIds  需要设置点击事件的资源id
          * 第四个属性 animationResId dialog 弹出动画，如果不使用自己的，则传0
          * 第五个属性 isDismiss      按钮点击后是否默认取消dialog {@code true}取消 {@code false} 不取消
-         * 第六个属性 position       dialog 显示位置，默认CENTER,不设置时可以传0
+         * 第六个属性 isDismissTouchOut 是否触摸dialog外部区域消失dialog显示
+         * 第七个属性 isKeyDownForbid   设置Dialog显示时是否拦截返回键事件
+         * 第八个属性 position       dialog 显示位置，默认CENTER,不设置时可以传0
          */
     final SDCustomDialog customDialog = new SDCustomDialog(this, R.layout.dialog_layout, new int[]{R.id.dialog_sure, R.id.dialog_cancel}, 0, true, Gravity.CENTER);
             customDialog.setOnCenterItemClickListener(new SDCustomDialog.OnCustomDialogItemClickListener() {
@@ -58,11 +59,18 @@
                             SDToast.toast("确定按钮被点击了");
                             break;
                     }
-
                 }
             });
             customDialog.show();
     ```
+
+* 也可以使用Java代码设置部分属性
+    ```
+        sdCustomDialog.setIsDismissTouchOut(true);
+        sdCustomDialog.setKeyDownForbid(true);
+    ```
+> * 传入了控件id集合（int[] listenedIds)时，必须要实现 OnCustomDialogItemClickListener 接口
+
 
 <h3 name="sdnicedialog" id="sdnicedialog">二、SDNiceDialog</h3>
 
