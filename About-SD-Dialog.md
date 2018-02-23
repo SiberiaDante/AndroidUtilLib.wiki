@@ -1,11 +1,9 @@
 # 目录
 
 * [SDCustomDialog](#sdcustomdialog)
-* [SDNiceDialog](#sdnicedialog)
-* [SDBottomDialog](#sdbottomdialog)
+* [SDBottomItemDialog](#sdbottomitemdialog)
 * [SDEditDialog](#sdeditdialog)
 * [SDEnsureDialog](#sdensuredialog)
-* [SDEnsureSubDialog](#sdensuresubdialog)
 
 <h3 name="sdcustomdialog" id="sdcustomdialog">一、SDCustomDialog</h3>
 
@@ -69,69 +67,11 @@
         sdCustomDialog.setIsDismissTouchOut(true);
         sdCustomDialog.setKeyDownForbid(true);
     ```
+
+* 注意--------
 > * 传入了控件id集合（int[] listenedIds)时，必须要实现 OnCustomDialogItemClickListener 接口
 
-
-<h3 name="sdnicedialog" id="sdnicedialog">二、SDNiceDialog</h3>
-
-* 基本使用：传入dialog布局即可，可通过holder.getView()获取子控件做相应的处理
-
-    ```
-    SDNiceDialog.init()
-                    .setLayoutId(R.layout.friend_set_layout)
-                    .setConvertListener(new ViewConvertListener() {
-                        @Override
-                        public void convertView(ViewHolder holder, final BaseNiceDialog dialog) {
-                            holder.getView(R.id.tv_friend_label).setOnClickListener(new View.OnClickListener() {
-                                @Override
-                                public void onClick(View view) {
-                                    SDToast.toast("设置备注和标签按钮被点击");
-                                    dialog.dismiss();
-                                }
-                            });
-
-                        }
-                    })
-                    .setShowBottom(true)
-                    .setHeight(310)
-                    .show(getSupportFragmentManager());
-    ```
-* 其他属性说明
-    <table>
-        <tr>
-            <td>.setDimAmount(0.3f)</tr>
-            <td>调节灰色背景透明度[0-1]，默认0.5f</tr>
-        </tr>
-        <tr>
-            <td>.setShowBottom(true)</tr>
-            <td>是否在底部显示dialog，默认flase</tr>
-        </tr>
-        <tr>
-            <td>.setMargin()</tr>
-            <td>dialog左右两边到屏幕边缘的距离（单位：dp），默认0dp</tr>
-        </tr>
-        <tr>
-            <td>.setWidth()</tr>
-            <td>dialog宽度（单位：dp），默认为屏幕宽度，-1代表WRAP_CONTENT</tr>
-        </tr>
-        <tr>
-            <td>.setHeight()</tr>
-            <td>dialog高度（单位：dp），默认为WRAP_CONTENT</tr>
-        </tr>
-        <tr>
-            <td>.setOutCancel(false)</tr>
-            <td>点击dialog外是否可取消，默认true</tr>
-        </tr>
-        <tr>
-            <td>.setAnimStyle(R.style.EnterExitAnimation) </tr>
-            <td>设置dialog进入、退出的动画style(底部显示的dialog有默认动画)</tr>
-        </tr>
-        <tr>
-            <td>.show(getSupportFragmentManager())</tr>
-            <td>显示dialog</tr>
-        </td>
-    </table>
-<h3 name="sdbottomdialog" id="sdbottomdialog">三、SDBottomDialog</h3>
+<h3 name="sdbottomitemdialog" id="sdbottomitemdialog">二、SDBottomItemDialog</h3>
 
 * 一个仿IOS底部弹窗的dialog，可以添加多个条目，并且支持自定义字体颜色
 
@@ -152,7 +92,7 @@
                         .show();
     ```
 
-<h3 name="sdeditdialog" id="sdeditdialog">四、SDEditDialog</h3>
+<h3 name="sdeditdialog" id="sdeditdialog">三、SDEditDialog</h3>
 
 * 可编辑的、带确认和取消按钮的Dialog
     ```
@@ -174,7 +114,7 @@
             });
             dialog.show();
     ```
-<h3 name="sdensuredialog" id="sdensuredialog">五、SDEnsureDialog</h3>
+<h3 name="sdensuredialog" id="sdensuredialog">四、SDEnsureDialog</h3>
 
 * 带标题、取消按钮、确认按钮的弹窗提示Dialog，标题、取消、确认对应的文字可以自定义
     ```
@@ -196,21 +136,5 @@
                         }
                     });
             ensureDialog.show();
-    ```
-<h3 name="sdensuresubdialog" id="">六、SDEnsureSubDialog</h3>
-
-* 确认Dialog，可设置logo、标题、内容
-    ```
-    final SDEnsureSubDialog sdEnsureSubDialog = new SDEnsureSubDialog(this);//提示弹窗
-            sdEnsureSubDialog.setLogo(R.drawable.notice);//设置logo
-            sdEnsureSubDialog.setTitle("SiberiaDante");//设置标题
-            sdEnsureSubDialog.setContent(getString(R.string.about_me));//设置内容
-            sdEnsureSubDialog.getTvSure().setOnClickListener(new View.OnClickListener() {
-                @Override
-                public void onClick(View v) {
-                    sdEnsureSubDialog.cancel();
-                }
-            });
-            sdEnsureSubDialog.show();
     ```
 
