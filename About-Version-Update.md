@@ -1,4 +1,7 @@
 ## [版本更新说明]
+v1.1.1(未发布)
+    * 增加组件SDRoundImageView：支持设置ImageView圆角、圆形
+    * SDNormalDecoration增加支持设置左右间距
 v1.1.0
     大版本更新，重构项目结构等
 * 1.0.8
