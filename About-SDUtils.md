@@ -15,7 +15,7 @@ appExit():退出应用程序
 ```
 isActivityRunning(Activity activity):判断Activity是否在运行
 isActivityExists(@NonNull String packageName, @NonNull String activityName):判断Activity是否存在
-getLauncherActivity(String packageName):获取应用的启动 activity
+getLauncherActivity(String packageName):    获取应用的启动 activity
 ```
 
 ### SDAppUtil 获取应用/手机信息、判断应用是否安装，卸载/安装APP，手机网络面板设置等
