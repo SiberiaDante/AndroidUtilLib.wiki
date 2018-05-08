@@ -1,3 +1,32 @@
+# Util相关说明文档
+
+* [SDActivityUtil](#SDActivityUtil)
+* [SDAppUtil](#SDAppUtil)
+* [SDBitmapUtil](#SDBitmapUtil)
+* [SDCleanUtil](#SDCleanUtil)
+* [SDCloseUtil](#SDCloseUtil)
+* [SDCrashHandlerUtil](#SDCrashHandlerUtil)
+* [SDDataUtil](#SDDataUtil)
+* [SDDateUtil](#SDDateUtil)
+* [SDEncryptUtil](#SDEncryptUtil)
+* [SDFileUtil](#SDFileUtil)
+* [SDIntentUtil](#SDIntentUtil)
+* [SDKeyboardUtil](#SDKeyboardUtil)
+* [SDLogUtil](#SDLogUtil)
+* [SDMathUtil](#SDMathUtil)
+* [SDNetworkUtil](#SDNetworkUtil)
+* [SDNumberUtil](#SDNumberUtil)
+* [SDPhoneUtil](#SDPhoneUtil)
+* [SDProcessUtil](#SDProcessUtil)
+* [SDRegexUtil](#SDRegexUtil)
+* [SDScreenUtil](#SDScreenUtil)
+* [SDShellUtil](#SDShellUtil)
+* [SDSnackBarUtil](#SDSnackBarUtil)
+* [SDSPUtil](#SDSPUtil)
+* [SDStorageUtil](#SDStorageUtil)
+* [SDStringUtil](#SDStringUtil)
+* [SDToastUtil](#SDToastUtil)
+* [SDTransitionUtil](#SDTransitionUtil)
 
 ### SDActivityManagerUtil Activity管理工具类
 ```
@@ -58,7 +87,7 @@ getInstallAppInfo():获取已安装的所有应用的包名和启动logo
 getInstallAppInfo(Context context):获取已安装的所有应用的包名和启动logo
 getInstallAppInfo(Context context, boolean showSystemApp):获取已安装的所有应用的包名和启动logo
 ``` 
-
+<h2 name="SDActivityUtil" id="SDActivityUtil">SDActivityUtil:页面工具类</h2>
 ### SDBitmapUtil Bitmap相关处理工具类
 ```
 bitmapToBytes(Bitmap bitmap)：bitmap转byteArr
