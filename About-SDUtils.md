@@ -88,7 +88,9 @@ getInstallAppInfo(Context context):获取已安装的所有应用的包名和启
 getInstallAppInfo(Context context, boolean showSystemApp):获取已安装的所有应用的包名和启动logo
 ``` 
 <h2 name="SDActivityUtil" id="SDActivityUtil">SDActivityUtil:页面工具类</h2>
+
 ### SDBitmapUtil Bitmap相关处理工具类
+
 ```
 bitmapToBytes(Bitmap bitmap)：bitmap转byteArr
 bitmapToBytes(Bitmap bitmap, int quality)：bitmap转byteArr
