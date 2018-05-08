@@ -1,21 +1,29 @@
 # Util相关说明文档
 
+* [SDActivityManagerUtil](#SDActivityManagerUtil)
 * [SDActivityUtil](#SDActivityUtil)
 * [SDAppUtil](#SDAppUtil)
 * [SDBitmapUtil](#SDBitmapUtil)
+* [SDCacheUtil](#SDCacheUtil)
 * [SDCleanUtil](#SDCleanUtil)
 * [SDCloseUtil](#SDCloseUtil)
 * [SDCrashHandlerUtil](#SDCrashHandlerUtil)
 * [SDDataUtil](#SDDataUtil)
 * [SDDateUtil](#SDDateUtil)
+* [SDDeviceUtil](#SDDeviceUtil)
+* [SDDrawableUtil](#SDDrawableUtil)
 * [SDEncryptUtil](#SDEncryptUtil)
 * [SDFileUtil](#SDFileUtil)
+* [SDFormatUtil](#SDFormatUtil)
 * [SDIntentUtil](#SDIntentUtil)
+* [SDJumpUtil](#SDJumpUtil)
 * [SDKeyboardUtil](#SDKeyboardUtil)
 * [SDLogUtil](#SDLogUtil)
 * [SDMathUtil](#SDMathUtil)
 * [SDNetworkUtil](#SDNetworkUtil)
 * [SDNumberUtil](#SDNumberUtil)
+* [SDObjectUtil](#SDObjectUtil)
+* [SDPhotoUtil](#SDPhotoUtil)
 * [SDPhoneUtil](#SDPhoneUtil)
 * [SDProcessUtil](#SDProcessUtil)
 * [SDRegexUtil](#SDRegexUtil)
@@ -23,12 +31,15 @@
 * [SDShellUtil](#SDShellUtil)
 * [SDSnackBarUtil](#SDSnackBarUtil)
 * [SDSPUtil](#SDSPUtil)
+* [SDStatusBarUtil](#SDStatusBarUtil)
 * [SDStorageUtil](#SDStorageUtil)
 * [SDStringUtil](#SDStringUtil)
+* [SDTimerUtil](#SDTimerUtil)
 * [SDToastUtil](#SDToastUtil)
 * [SDTransitionUtil](#SDTransitionUtil)
 
-### SDActivityManagerUtil Activity管理工具类
+<h3 name="SDActivityManagerUtil" id="SDActivityManagerUtil">SDActivityManagerUtil:Activity管理工具类</h3>
+
 ```
 addActivity(Activity activity):向栈中添加一个Activity
 removeActivity(Activity activity):移除栈中的某一个Activity
@@ -40,14 +51,16 @@ finishAllActivity():结束栈中所有的Activity
 appExit():退出应用程序
 ```
 
-### SDActivityUtil Activity相关工具类
+<h3 name="SDActivityUtil" id="SDActivityUtil">SDActivityUtil:Activity相关工具类</h3>
+
 ```
 isActivityRunning(Activity activity):判断Activity是否在运行
 isActivityExists(@NonNull String packageName, @NonNull String activityName):判断Activity是否存在
 getLauncherActivity(String packageName):获取应用的启动 activity
 ```
 
-### SDAppUtil 获取应用/手机信息、判断应用是否安装，卸载/安装APP，手机网络面板设置等
+<h3 name="SDAppUtil" id="SDAppUtil">SDAppUtil:获取应用/手机信息、判断应用是否安装，卸载/安装APP，手机网络面板设置等</h3>
+
 ```
 getPackageName():获取APP包名
 getAppName():获取App名称
@@ -89,7 +102,7 @@ getInstallAppInfo(Context context, boolean showSystemApp):获取已安装的所�
 ``` 
 <h2 name="SDActivityUtil" id="SDActivityUtil">SDActivityUtil:页面工具类</h2>
 
-### SDBitmapUtil Bitmap相关处理工具类
+<h3 name="SDBitmapUtil" id="SDBitmapUtil">SDBitmapUtil:Bitmap相关处理工具类</h3>
 
 ```
 bitmapToBytes(Bitmap bitmap)：bitmap转byteArr
