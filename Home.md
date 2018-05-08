@@ -1,11 +1,6 @@
 # SiberiaDanteLib
 
 > [版本更新说明](https://github.com/SiberiaDante/AndroidUtilLib/wiki/About-Version-Update)
-
-关注我微信公众号：mumacode
-
-![](https://github.com/SiberiaDante/AndroidUtilLib/blob/master/Documents/imgs/icon_qrcode.jpg)
-
     
 ## SD-view
 ### <a href="https://github.com/SiberiaDante/SiberiaDanteLib/wiki/About-SD-Dialog">SD-Dialog</a>
