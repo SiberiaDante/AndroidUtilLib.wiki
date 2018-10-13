@@ -1,253 +1,143 @@
 # SiberiaDanteLib
+>#### 旨在打造一款属于Android快速开发的强大工具库
+>#### 项目包含library和sample，每个library中的工具类都在sample中作了测试，如遇到bug，烦请提交[Issuses](https://github.com/SiberiaDante/SiberiaDanteLib/issues)，万分感谢.使用中也可以参考sample.
 
-> [版本更新说明](https://github.com/SiberiaDante/AndroidUtilLib/wiki/About-Version-Update)
-    
-## SD-view
-### <a href="https://github.com/SiberiaDante/SiberiaDanteLib/wiki/About-SD-Dialog">SD-Dialog</a>
+[![](https://jitpack.io/v/SiberiaDante/AndroidUtilLib.svg)](https://jitpack.io/#SiberiaDante/AndroidUtilLib)
 
-<table align="left">
-    <tr style="color:red">
-        <th>Dialog相关封装</th>
-        <th>简单说明</th>
-    </tr>
-    <tr>
-        <td>SDNiceDialog</a></td>
-        <td>只需要传入布局id,可实现子View事件的监听、设置Dialog相关属性等</td>
-    </tr>
-    <tr>
-        <td>SDBottomDialog</td>
-        <td>仿IOS底部弹出可拓展多个item的dialog</td>
-    </tr>
-    <tr>
-        <td>SDCustomDialog</td>
-        <td>通用可自定义的dialog,可以传入任何自定义的布局</td>
-    </tr>
-    <tr>
-        <td>SDEditDialog</td>
-        <td>仿IOS弹出可编辑dialog</td>
-    </tr>
-    <tr>
-        <td>SDEnsureDialog</td>
-        <td>常规提示确认dialog</td>
-    </tr>
-    <tr>
-        <td>SDEnsureSubDialog</td>
-        <td>常规提示确认dialog,带标题，可设置log</td>
-    </tr>
-</table>
+```
+implementation 'com.github.SiberiaDante:AndroidUtilLib:最新的'
+```
+#### 初始化
+```
+ SDAndroidLib.initLib(context);//初始化
+ SDAndroidLib.setDebug(true);//开启Debug模式
+```
 
-### <a href="https://github.com/SiberiaDante/SiberiaDanteLib/wiki/About-SD-TitleBar">SD-TitleBar</a>
-<table  align="left">
-    <tr>
-        <th colspan="2" style="color:red">标题栏</th>
-    </tr>
-    <tr>
-        <td>SDTitleBar</td>
-        <td>常规的titleBar的封装,支持xml属性和Java代码设置</td>
-    </tr>
-    <tr>
-        <td>SDTitleLayout</td>
-        <td>常规的能够满足开发需求的标题栏的封装，仅支持Java代码设置</td>
-    </tr>
-</table>
+### 文档更新跟不上，具体使用参考 utilsample
 
-### <a href="https://github.com/SiberiaDante/SiberiaDanteLib/wiki/About-SD-View">其他SD-View相关</a>
-<table  align="left">
-    <tr>
-        <th colspan="2" style="color:red">其他View相关</th>
-    </tr>
-    <tr>
-        <td>PicassoCircleTransfer</td>
-        <td>Picasso加载图片时将图片转换为圆形工具</td>
-    </tr>
-    <tr>
-        <td>QQStepView</td>
-        <td> 自定义View实现仿QQ运动步数功能</td>
-    </tr>
-    <tr>
-        <td></td>
-        <td></td>
-    </tr>
-</table>
+#### SD-Util
+```
+SDActivityUtil                      Activity相关处理工具类
+SDAppUtil                           获取应用、手机、安卓系统等信息,安装应用等
+SDBitmapUtil                        图片处理相关工具类
+SDCacheUtil                         缓存相关工具类
+SDCleanUtil                         清除缓存、数据、文件、数据库等相关工具类
+SDCloseUtil                         关闭流等相关工具类
+CrashHandler                        Crash异常处理等相关工具类
+SDDataUtil                          对象处理相关类
+SDDateUtil                          时间、日期转换
+SDDeviceUtil                        手机设备相关处理类
+SDDrawableUtil                      drawable 相关处理工具类
+SDEncryptUtil                       加密算法相关工具类
+SDFileUtil                          文件处理相关工具类
+SDFormatUtil                        格式化相关处理工具类
+SDIntentUtil                        Intent相关工具类
+SDJumpUtil                          页面跳转、打开浏览器、发送短信、设置面板等工具类
+SDKeyBoardUtil                      键盘相关工具类
+SDLogUtil                           日志打印控制工具类
+SDMathUtil                          数学公式计算工具类
+SDNetWorkUtil                       判断网络连接、获取网络类型等
+SDNumberUtil                        数字工具类
+SDObjectUtil                        对象处理工具类
+SDPhotoUtils                        调用系统相机、相册、裁剪等工具类
+SDProcessUtil
+SDRegexUtil                         正则验证相关工具类
+SDScreenUtil                        获取屏幕宽高、设置状态栏、导航栏、全屏、截图等相关工具类
+SDShellUtil
+SDSnackBarUtil
+SDSPUtil                            SharedPreference的封装，用来储存数据
+SDStorageUtil                       SD卡处理以及存储相关工具类
+SDStringUtil                        字符处理相关工具类
+SDTimerUtil                         计时相关工具类
+SDToastUtil                         toast吐司工具类
+SDTransitionUtil                    数据、数值转换相关类
+```
+#### 加解密、校验相关工具类
+```
+SD3DesUtil
+SDAESUtil
+SDBase64Util
+SDDESUtil
+SDEncryptUtil
+SDMD2Util
+SDMD5Util
+SDRSAUtil
+SDSHA1Util
+SDSHA224Util
+SDSHA256Util
+SDSHA384Util
+SDSHA512Util
+```
+#### 动画相关
+```
+SDZoomImageView         缩放一张图片的动画
+SDSkipLoadView          跳跃动画
+SDRotateLayoutImageView 旋转一张图片的动画
+SDCircleTranslationX    仿百度圆加载动画
+SDCircleMove            仿百度圆加载动画
+```
+#### Dialog相关
+```
+SDBottomItemDialog          仿IOS底部弹出可拓展多个item的dialog     
+SDCustomDialog              通用可自定义的dialog,可以传入任何自定义的布局
+SDEditDialog                仿IOS弹出可编辑dialog
+SDEnsureDialog              常规提示确认dialog
+```
 
-## <a href="https://github.com/SiberiaDante/SiberiaDanteLib/wiki/About-SD-Widget">SD-Widget</a>
+#### 自定义View
+```
+SDStepView          仿QQ运动步数功能
+```
 
-<table align="left">
-    <tr style="color:red">
-        <th>SD-Widget相关类</th>
-        <th>SD-Widget相关类简要说明</th>
-    </tr>
-    <tr>
-        <td>SDCenterAlignImageSpan</td>
-        <td>图文混排对齐</td>
-    </tr>
-    <tr>
-        <td>SDHexagonView</td>
-        <td>正六边形TextView</td>
-    </tr>
-    <tr>
-        <td>SDJustifyTextView</td>
-        <td>适用文字对齐，错乱修正等；原文地址：https://github.com/ufo22940268/android-justifiedtextview</td>
-    </tr>
-    <tr>
-        <td>SDLetterSpaceTextView</td>
-        <td>可设置文字间距的TextView</td>
-    </tr>
-    <tr>
-        <td>SDRadioButton</td>
-        <td>可设置图片大小的RadioButton</td>
-    </tr>
-    <tr>
-        <td>SDRoundFrameLayout</td>
-        <td>可在布局中直接设置shape相关的属性（背景颜色、角度等）</td>
-    </tr>
-    <tr>
-        <td>SDRoundImage</td>
-        <td>圆形ImageView控件,直接在布局中使用</td>
-    </tr>
-    <tr>
-        <td>SDRoundLinearLayout</td>
-        <td>可在布局中直接设置shape相关的属性（背景颜色、角度等）</td>
-    </tr>
-    <tr>
-        <td>SDRoundRelativeLayout</td>
-        <td>可在布局中直接设置shape相关的属性（背景颜色、角度等）</td>
-    </tr>
-    <tr>
-        <td>SDRoundTextView</td>
-        <td>可在布局中直接设置shape相关的属性（背景颜色、角度等）</td>
-    </tr>
-    <tr>
-        <td>SuperTextView</td>
-        <td>超酷炫的TextView，可以设置出各种特效文字</td>
-    </tr>
-</table>
+#### RecyclerView 分隔线
+```
+SDDrawableDecoration        RecyclerView 分隔线，可传入一个Drawable对象作为分割线
+SDNormalDecoration          RecyclerView 分隔线,可设置颜色和高度
+```
+#### SD-Widget相关类
+```
+SDLineEditText              自定义下划线的EditText
+SDCashierInputFilter        格式化EditText只能输入金额格式的数字
+SDFlowTagLayout             自适应的标签流式布局，适用于搜索历史、标签等
+SDShapeFrameLayout          简化FrameLayout shape 画背景
+SDAvatarListLayout          头像列表叠加组件
+SDCircleImageView           圆形ImageView，可设置描边相关等
+SDNotifyImageView           带通知圆点的ImageView
+SDRoundImageView            可以设置ImageView 圆角、圆等
+SDFullyGridLayoutManager    解决ScrollView嵌套RecyclerView的问题
+SDFullyLinearLayoutManager  解决ScrollView嵌套RecyclerView的问题
+SDFullyStaggeredGridLayoutManager   解决ScrollView嵌套RecyclerView的问题
+SDShapeLinearLayout         简化LinearLayout shape 画背景
+SDDrawableRadioButton       可设置图片大小的RadioButton
+SDNotifyRadioButton         带通知圆点的RadioButton
+SDShapeRelativeLayout       简化RelativeLayout shape 画背景
+SDHexagonView               正六边形TextView
+SDLetterIndexView           字母索引组件
+SDRatingBarView             评分组件
+SDTitleLayout               通用的标题栏，支持动态修改、沉浸式等
+SDVerificationCodeView      验证码/密码方框格式输入控件
+SDAdaptiveTextView          解决TextView的内容中包含中英文导致自动换行bug
+SDFoldTextView
+SDShapeTextView             简化TextView shape 画背景
+SDLetterSpaceTextView
+SuperTextView
+SDCenterAlignImageSpan      图文混排对齐的ImageSpan
+```
 
-## <a href="https://github.com/SiberiaDante/SiberiaDanteLib/wiki/About-SD-Util">SD-Util</a>
-
-<table align="left">
-    <tr style="color:red">
-        <th>SD-Util相关类</th>
-        <th>SD-Util相关类简要说明</th>
-    </tr>
-    <tr>
-        <td>SDActivityUtil</td>
-        <td>页面跳转、传值、启动应用等工具类</td>
-    </tr>
-    <tr>
-        <td>SDAppUtil</td>
-        <td>获取应用、手机、安卓系统等信息,安装应用等</td>
-    </tr>
-    <tr>
-        <td>SDBitmapUtil</td>
-        <td>图片处理相关工具类</td>
-    </tr>
-    <tr>
-        <td>SDCleanUtil</td>
-        <td>清除缓存、数据、文件、数据库等相关工具类</td>
-    </tr>
-    <tr>
-        <td>SDCloseUtil</td>
-        <td>关闭流等相关工具类</td>
-    </tr>
-    <tr>
-        <td>CrashHandler</td>
-        <td>Crash异常处理等相关工具类</td>
-    </tr>
-    <tr>
-        <td>SDDataUtil</td>
-        <td>对象处理相关类</td>
-    </tr>
-    <tr>
-        <td>SDDateUtil</td>
-        <td>时间、日期转换</td>
-    </tr>
-    <tr>
-        <td>SDEncryptUtil</td>
-        <td>加密算法相关工具类</td>
-    </tr>
-    <tr>
-        <td>SDFileUtil</td>
-        <td>文件处理相关工具类</td>
-    </tr>
-    <tr>
-        <td>SDIntentUtil</td>
-        <td>Intent相关工具类</td>
-    </tr>
-    <tr>
-        <td>SDKeyBoardUtil</td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>SDLogUtil</td>
-        <td>日志打印控制工具类</td>
-    </tr>
-    <tr>
-        <td>SDMathUtil</td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>SDNetWorkUtil</td>
-        <td>判断网络连接、获取网络类型等</td>
-    </tr>
-    <tr>
-        <td>SDNumberUtil</td>
-        <td>数字工具类</td>
-    </tr>
-    <tr>
-        <td>SDPhoneUtil</td>
-        <td>手机设备相关处理工具类</td>
-    </tr>
-    <tr>
-        <td>SDProcessUtil</td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>SDRegexUtil</td>
-        <td>正则验证相关工具类</td>
-    </tr>
-    <tr>
-        <td>SDScreenUtil</td>
-        <td>获取屏幕宽高、设置状态栏、导航栏、全屏、截图等相关工具类</td>
-    </tr>
-    <tr>
-        <td>SDShellUtil</td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>SDSnackBarUtil</td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>SDSPUtil</td>
-        <td>SharedPreference的封装，用来储存数据</td>
-    </tr>
-    <tr>
-        <td>SDStorageUtil</td>
-        <td>SD卡处理以及存储相关工具类</td>
-    </tr>
-    <tr>
-        <td>SDStringUtil</td>
-        <td>字符处理相关工具类</td>
-    </tr>
-    <tr>
-        <td>SDToast</td>
-        <td>toast吐司工具类</td>
-    </tr>
-    <tr>
-        <td>SDTransitionUtil</td>
-        <td>dp、px、sp等转换相关工具类</td>
-    </tr>
-    <tr>
-        <td>SpannableStringUtil</td>
-        <td></td>
-    </tr>
-</table>
+#### 标题栏[【详细使用方法和介绍点这里查看】](https://github.com/SiberiaDante/TitleLayout)
+```
+SDTitleLayout       常规的能够满足开发需求的标题栏的封装，并支持Java代码设置
+```
+#### 屏幕适配
+```
+BaseActivity中使用如下代码（setContentView之前）：
+if (SDScreenUtil.isPortrait()) {
+    SDScreenUtil.adaptScreenPortrait(this, 360);
+} else {
+    SDScreenUtil.adaptScreenLandscape(this, 360);
+}
+setContentView(***)
+```
 
 
- 参考:https://github.com/Blankj/AndroidUtilCode
-
-<!--  推荐-->
-[Android开发必备经典收藏集（整理中）]:http://www.jianshu.com/p/a49081da249a
-[TitleLayout——通用万能标题栏]:https://github.com/SiberiaDante/TitleLayout
-[CustomDialog——通用万能Dialog]:https://github.com/SiberiaDante/CustomDialog
+## [版本更新说明](https://github.com/SiberiaDante/AndroidUtilLib/wiki/About-Version-Update)
